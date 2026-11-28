@@ -1,0 +1,16 @@
+# 家庭菜園の始め方相談室
+
+> 家庭菜園の始め方相談室は、これから野菜づくりを始めたい人のために、土・プランター・道具・苗の初期費用と、季節ごとの追加費用を計算する専門メディアです。いきなり畑や高額な道具を勧めません。ベランダのプランター1つから始める総額と、無理なく続けるための選び方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/katei-saien/
+- https://reiclam.github.io/factory-1/katei-saien/tool/
+- https://reiclam.github.io/factory-1/katei-saien/guide1/
+- https://reiclam.github.io/factory-1/katei-saien/guide2/
+- https://reiclam.github.io/factory-1/katei-saien/plans/
+- https://reiclam.github.io/factory-1/katei-saien/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

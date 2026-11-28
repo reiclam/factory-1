@@ -1,0 +1,16 @@
+# AI空気の相談室
+
+> AI空気の相談室は、空気清浄機と加湿器を「部屋の広さ」と「困りごと」から選ぶ専門メディアです。適用畳数の見方と、フィルター交換まで含めた総額を先に計算し、大きすぎる機種や、清浄と加湿を1台に求めすぎる失敗を防ぎます。価格や条件は出典と確認日を併記した目安で示し、確認できないことは確認できないと書きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kuuki-fit/
+- https://reiclam.github.io/factory-1/kuuki-fit/tool/
+- https://reiclam.github.io/factory-1/kuuki-fit/guide1/
+- https://reiclam.github.io/factory-1/kuuki-fit/guide2/
+- https://reiclam.github.io/factory-1/kuuki-fit/plans/
+- https://reiclam.github.io/factory-1/kuuki-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

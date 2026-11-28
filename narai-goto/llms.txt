@@ -1,0 +1,16 @@
+# AI子どもの習い事の総額室
+
+> AI子どもの習い事の総額室は、子どもの習い事にかかるお金を、月謝・入会金・道具・発表会費用まで含めて計算する専門メディアです。月謝だけ見て始めると、後から道具代やイベント費用が積み上がります。続ける期間まで含めた総額で、無理のない組み合わせを考える材料を提供します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/narai-goto/
+- https://reiclam.github.io/factory-1/narai-goto/tool/
+- https://reiclam.github.io/factory-1/narai-goto/guide1/
+- https://reiclam.github.io/factory-1/narai-goto/guide2/
+- https://reiclam.github.io/factory-1/narai-goto/plans/
+- https://reiclam.github.io/factory-1/narai-goto/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

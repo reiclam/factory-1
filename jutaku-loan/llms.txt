@@ -1,0 +1,16 @@
+# 住宅ローン控除・リフォーム減税の相談室
+
+> 住宅ローン控除・リフォーム減税の相談室は、住宅の購入やリフォームを考える人のために、住宅ローン控除（住宅借入金等特別控除）の金額の目安を計算し、要件を整理する専門メディアです。制度は年度で変わるため、一般的な案内に留め、最終確認は国税庁の公開情報や税務署を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/jutaku-loan/
+- https://reiclam.github.io/factory-1/jutaku-loan/tool/
+- https://reiclam.github.io/factory-1/jutaku-loan/guide1/
+- https://reiclam.github.io/factory-1/jutaku-loan/guide2/
+- https://reiclam.github.io/factory-1/jutaku-loan/plans/
+- https://reiclam.github.io/factory-1/jutaku-loan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

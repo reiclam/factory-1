@@ -1,0 +1,16 @@
+# AIメガネの適合室
+
+> AIメガネの適合室は、メガネの買い替えや初めての作成で、レンズの種類とフレーム選びの適合を整理する専門メディアです。度数は眼科での処方や検診が前提であり、このサイトはその代わりにはなりません。処方内容をもとに、用途に合うレンズと無理のないフレームを選ぶための判断材料を提供します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/megane-fit/
+- https://reiclam.github.io/factory-1/megane-fit/tool/
+- https://reiclam.github.io/factory-1/megane-fit/guide1/
+- https://reiclam.github.io/factory-1/megane-fit/guide2/
+- https://reiclam.github.io/factory-1/megane-fit/plans/
+- https://reiclam.github.io/factory-1/megane-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

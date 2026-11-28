@@ -1,0 +1,16 @@
+# AIカメラの始め方室
+
+> AIカメラの始め方室は、一眼カメラ（ミラーレス）を始めたい人のために、本体とレンズ、細かな付属品まで含めた総額を計算する専門メディアです。カメラは本体よりレンズにお金がかかる趣味です。最初に買うべきでないレンズも含め、段階ごとの金額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/camera-start/
+- https://reiclam.github.io/factory-1/camera-start/tool/
+- https://reiclam.github.io/factory-1/camera-start/guide1/
+- https://reiclam.github.io/factory-1/camera-start/guide2/
+- https://reiclam.github.io/factory-1/camera-start/plans/
+- https://reiclam.github.io/factory-1/camera-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

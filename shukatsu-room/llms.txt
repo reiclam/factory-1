@@ -1,0 +1,16 @@
+# 終活・お墓の相談室
+
+> 終活・お墓の相談室は、終活を考え始めた方とそのご家族のために、やることの順番と、お墓・葬儀にかかる費用の目安を整理する専門メディアです。急かすことはしません。一般的な手続きの案内であり、個別の判断が必要な場合は専門家への相談を案内します。費用の目安は、一般的な価格帯に基づく案内です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shukatsu-room/
+- https://reiclam.github.io/factory-1/shukatsu-room/tool/
+- https://reiclam.github.io/factory-1/shukatsu-room/guide1/
+- https://reiclam.github.io/factory-1/shukatsu-room/guide2/
+- https://reiclam.github.io/factory-1/shukatsu-room/plans/
+- https://reiclam.github.io/factory-1/shukatsu-room/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# AI光回線の計算室
+
+> AI光回線の計算室は、光回線の月額表示だけでは比べられない工事費・手数料・キャンペーン特典を含めた初年度の総額を計算する専門メディアです。戸建てとマンションで料金も工事も違うため、住まいの条件から先に分けて示します。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/hikari-net/
+- https://reiclam.github.io/factory-1/hikari-net/tool/
+- https://reiclam.github.io/factory-1/hikari-net/guide1/
+- https://reiclam.github.io/factory-1/hikari-net/guide2/
+- https://reiclam.github.io/factory-1/hikari-net/plans/
+- https://reiclam.github.io/factory-1/hikari-net/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

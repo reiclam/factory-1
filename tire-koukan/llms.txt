@@ -1,0 +1,16 @@
+# AIタイヤ交換の判断室
+
+> AIタイヤ交換の判断室は、「タイヤを替えた方がいいと言われたけれど、本当に今なのか」が分からない人のために、溝の深さ・ひび割れ・製造からの年数・摩耗の状態の4点から、交換の要否を点数で判定する専門メディアです。まだ使えるタイヤは、まだ使えるとはっきり示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/tire-koukan/
+- https://reiclam.github.io/factory-1/tire-koukan/tool/
+- https://reiclam.github.io/factory-1/tire-koukan/guide1/
+- https://reiclam.github.io/factory-1/tire-koukan/guide2/
+- https://reiclam.github.io/factory-1/tire-koukan/plans/
+- https://reiclam.github.io/factory-1/tire-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

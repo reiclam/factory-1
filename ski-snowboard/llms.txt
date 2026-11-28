@@ -1,0 +1,16 @@
+# AIスキー・スノーボード総額室
+
+> AIスキー・スノーボード総額室は、スキーやスノーボードを始めたい人のために、道具一式の購入費とレンタルの場合の費用を比べて計算する専門メディアです。ヘルメットなどの安全装備は削りません。年1回しか行かない人には、買わない方が安いという結論も金額で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/ski-snowboard/
+- https://reiclam.github.io/factory-1/ski-snowboard/tool/
+- https://reiclam.github.io/factory-1/ski-snowboard/guide1/
+- https://reiclam.github.io/factory-1/ski-snowboard/guide2/
+- https://reiclam.github.io/factory-1/ski-snowboard/plans/
+- https://reiclam.github.io/factory-1/ski-snowboard/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

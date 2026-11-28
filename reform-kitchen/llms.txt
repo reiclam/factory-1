@@ -1,0 +1,16 @@
+# AIキッチンリフォーム計算室
+
+> AIキッチンリフォーム計算室は、キッチンの交換にかかる総額を、本体価格と工事費、付帯費用に分けて計算する専門メディアです。見積もりで後から増えやすい項目を先に並べ、ショールームに行く前に、自分の家の条件での目安を持てるようにします。価格や条件は出典と確認日を併記した目安で示し、確認できないことは確認できないと書きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/reform-kitchen/
+- https://reiclam.github.io/factory-1/reform-kitchen/tool/
+- https://reiclam.github.io/factory-1/reform-kitchen/guide1/
+- https://reiclam.github.io/factory-1/reform-kitchen/guide2/
+- https://reiclam.github.io/factory-1/reform-kitchen/plans/
+- https://reiclam.github.io/factory-1/reform-kitchen/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

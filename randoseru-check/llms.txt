@@ -1,0 +1,16 @@
+# AIランドセルの判断室
+
+> AIランドセルの判断室は、年中・年長のお子さんのランドセル選びで、買う時期・素材・重さの判断を整理する専門メディアです。人気モデルは早く完売すると言われがちですが、体の成長に合うかどうかが本来の決め手です。焦らず選ぶための基準をチェックで示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/randoseru-check/
+- https://reiclam.github.io/factory-1/randoseru-check/tool/
+- https://reiclam.github.io/factory-1/randoseru-check/guide1/
+- https://reiclam.github.io/factory-1/randoseru-check/guide2/
+- https://reiclam.github.io/factory-1/randoseru-check/plans/
+- https://reiclam.github.io/factory-1/randoseru-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

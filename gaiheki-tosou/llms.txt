@@ -1,0 +1,16 @@
+# AI外壁塗装の判断室
+
+> AI外壁塗装の判断室は、外壁塗装の見積もりが適正かどうかを、塗装面積と塗料の種類、工程の内訳から判断する専門メディアです。総額だけでは比べられない見積もりを項目ごとに分解し、今すぐ塗る必要があるかどうかも含めて案内します。価格や条件は出典と確認日を併記した目安で示し、確認できないことは確認できないと書きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/gaiheki-tosou/
+- https://reiclam.github.io/factory-1/gaiheki-tosou/tool/
+- https://reiclam.github.io/factory-1/gaiheki-tosou/guide1/
+- https://reiclam.github.io/factory-1/gaiheki-tosou/guide2/
+- https://reiclam.github.io/factory-1/gaiheki-tosou/plans/
+- https://reiclam.github.io/factory-1/gaiheki-tosou/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

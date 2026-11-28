@@ -1,0 +1,16 @@
+# 新生活の家具家電室
+
+> 新生活の家具家電室は、進学・就職・結婚などで暮らしを新しく始める人のために、家具家電の総額を品目ごとに計算する専門メディアです。量販店の「新生活セット」は便利ですが、使わないものが含まれることもあります。要るものだけに絞った総額と比べてから決められるようにします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shinseikatsu/
+- https://reiclam.github.io/factory-1/shinseikatsu/tool/
+- https://reiclam.github.io/factory-1/shinseikatsu/guide1/
+- https://reiclam.github.io/factory-1/shinseikatsu/guide2/
+- https://reiclam.github.io/factory-1/shinseikatsu/plans/
+- https://reiclam.github.io/factory-1/shinseikatsu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# AI英会話・資格勉強の総額室
+
+> AI英会話・資格勉強の総額室は、英会話スクールやオンライン英会話、資格講座にかかるお金を、目標までの期間と総額で計算する専門メディアです。月額の安さだけで選ぶと、続かない・伸びないで結局高くつくことがあります。自分の目標と使える時間から逆算する選び方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/eikaiwa-room/
+- https://reiclam.github.io/factory-1/eikaiwa-room/tool/
+- https://reiclam.github.io/factory-1/eikaiwa-room/guide1/
+- https://reiclam.github.io/factory-1/eikaiwa-room/guide2/
+- https://reiclam.github.io/factory-1/eikaiwa-room/plans/
+- https://reiclam.github.io/factory-1/eikaiwa-room/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

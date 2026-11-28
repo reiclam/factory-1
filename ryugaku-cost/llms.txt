@@ -1,0 +1,16 @@
+# AI留学費用の計算室
+
+> AI留学費用の計算室は、短期・長期の留学にかかるお金を、学費・滞在費・渡航費・保険・ビザ関連費用まで含めて計算する専門メディアです。パンフレットの学費だけでは総額は見えません。期間と国・都市、滞在方法の組み合わせで総額がどう変わるかを、一般的な価格帯の目安で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/ryugaku-cost/
+- https://reiclam.github.io/factory-1/ryugaku-cost/tool/
+- https://reiclam.github.io/factory-1/ryugaku-cost/guide1/
+- https://reiclam.github.io/factory-1/ryugaku-cost/guide2/
+- https://reiclam.github.io/factory-1/ryugaku-cost/plans/
+- https://reiclam.github.io/factory-1/ryugaku-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# AIシロアリ判断室
+
+> AIシロアリ判断室は、シロアリ対策を頼むべきかどうかを、羽アリや木部の状態、床下の湿気などのサインから判定する専門メディアです。点検と駆除と予防の違いを分け、サインがない段階では「まだ対策しなくていい」結論も出します。被害の有無は断定せず、確認の手順を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shiroari-check/
+- https://reiclam.github.io/factory-1/shiroari-check/tool/
+- https://reiclam.github.io/factory-1/shiroari-check/guide1/
+- https://reiclam.github.io/factory-1/shiroari-check/guide2/
+- https://reiclam.github.io/factory-1/shiroari-check/plans/
+- https://reiclam.github.io/factory-1/shiroari-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

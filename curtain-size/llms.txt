@@ -1,0 +1,16 @@
+# AIカーテンとラグの計算室
+
+> AIカーテンとラグの計算室は、カーテンとラグの「長さが足りない」「幅が合わない」「総額が思ったより高い」を防ぐ専門メディアです。窓と床の測り方から必要な寸法を計算し、生地と縫製、ラグまで含めた総額を先に示します。価格や条件は出典と確認日を併記した目安で示し、確認できないことは確認できないと書きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/curtain-size/
+- https://reiclam.github.io/factory-1/curtain-size/tool/
+- https://reiclam.github.io/factory-1/curtain-size/guide1/
+- https://reiclam.github.io/factory-1/curtain-size/guide2/
+- https://reiclam.github.io/factory-1/curtain-size/plans/
+- https://reiclam.github.io/factory-1/curtain-size/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

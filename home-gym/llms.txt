@@ -1,0 +1,16 @@
+# AIホームジム総額室
+
+> AIホームジム総額室は、自宅にトレーニング器具を置きたい人のために、ダンベルやベンチなどの器具の総額と、床の保護や設置スペースの条件を合わせて計算する専門メディアです。器具は重く、床を傷つけることがあります。買ってから置けない失敗を防ぐため、条件から先に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/home-gym/
+- https://reiclam.github.io/factory-1/home-gym/tool/
+- https://reiclam.github.io/factory-1/home-gym/guide1/
+- https://reiclam.github.io/factory-1/home-gym/guide2/
+- https://reiclam.github.io/factory-1/home-gym/plans/
+- https://reiclam.github.io/factory-1/home-gym/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

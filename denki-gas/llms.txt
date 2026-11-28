@@ -1,0 +1,16 @@
+# AI電気・ガス料金室
+
+> AI電気・ガス料金室は、電気とガスの料金プランを、基本料金と使用量に応じた料金を合わせた年間総額で比べる専門メディアです。単価の安さだけでは順位が決まらないため、家庭ごとの使用量に合わせた計算で示します。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/denki-gas/
+- https://reiclam.github.io/factory-1/denki-gas/tool/
+- https://reiclam.github.io/factory-1/denki-gas/guide1/
+- https://reiclam.github.io/factory-1/denki-gas/guide2/
+- https://reiclam.github.io/factory-1/denki-gas/plans/
+- https://reiclam.github.io/factory-1/denki-gas/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

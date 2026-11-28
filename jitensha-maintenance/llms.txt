@@ -1,0 +1,16 @@
+# 自転車メンテナンス・修理の判断室
+
+> 自転車メンテナンス・修理の判断室は、愛用の自転車の不調を前にした人のために、症状から「自分で点検できる範囲か」「店での修理が妥当か」「買い替えを考え始める段階か」を判定する専門メディアです。安全に関わる部分は無理に自分で直すことを勧めず、店に相談すべき目安を正直に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/jitensha-maintenance/
+- https://reiclam.github.io/factory-1/jitensha-maintenance/tool/
+- https://reiclam.github.io/factory-1/jitensha-maintenance/guide1/
+- https://reiclam.github.io/factory-1/jitensha-maintenance/guide2/
+- https://reiclam.github.io/factory-1/jitensha-maintenance/plans/
+- https://reiclam.github.io/factory-1/jitensha-maintenance/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

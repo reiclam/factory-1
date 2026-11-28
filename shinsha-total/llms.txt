@@ -1,0 +1,16 @@
+# AI新車総額の計算室
+
+> AI新車総額の計算室は、新車の本体価格だけでは見えない登録費用・税金・オプションを含めた乗り出し総額を、先に計算して示す専門メディアです。見積もりをもらう前に総額の目安を知っておくと、オプションの要否やグレード選びで慌てずに判断できます。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shinsha-total/
+- https://reiclam.github.io/factory-1/shinsha-total/tool/
+- https://reiclam.github.io/factory-1/shinsha-total/guide1/
+- https://reiclam.github.io/factory-1/shinsha-total/guide2/
+- https://reiclam.github.io/factory-1/shinsha-total/plans/
+- https://reiclam.github.io/factory-1/shinsha-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

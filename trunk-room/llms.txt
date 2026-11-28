@@ -1,0 +1,16 @@
+# トランクルームの相談室
+
+> トランクルームの相談室は、引っ越しや片付けで収納を借りる人のために、必要な広さの見積もり方と、月額・初期費用・借りる期間を含めた総額を計算する専門メディアです。広すぎる契約は毎月の無駄になり、狭すぎると入りきりません。手放す・売るという選択肢も含めて、借りる前に考える材料を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/trunk-room/
+- https://reiclam.github.io/factory-1/trunk-room/tool/
+- https://reiclam.github.io/factory-1/trunk-room/guide1/
+- https://reiclam.github.io/factory-1/trunk-room/guide2/
+- https://reiclam.github.io/factory-1/trunk-room/plans/
+- https://reiclam.github.io/factory-1/trunk-room/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

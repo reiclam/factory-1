@@ -1,0 +1,16 @@
+# AI水槽・熱帯魚の始め方室
+
+> AI水槽・熱帯魚の始め方室は、水槽で熱帯魚を飼い始めたい人のために、水槽セットや底砂、魚を迎えるまでの初期費用と、エサや水換えなどの継続費用を合わせて計算する専門メディアです。水槽は「水を作る」準備期間が要ります。その手順と費用を、生き物を迎える前に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/suiso-aquarium/
+- https://reiclam.github.io/factory-1/suiso-aquarium/tool/
+- https://reiclam.github.io/factory-1/suiso-aquarium/guide1/
+- https://reiclam.github.io/factory-1/suiso-aquarium/guide2/
+- https://reiclam.github.io/factory-1/suiso-aquarium/plans/
+- https://reiclam.github.io/factory-1/suiso-aquarium/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# 確定申告チェック室
+
+> 確定申告チェック室は、副業を始めた会社員やフリーランスの方のために、確定申告が必要かどうかの目安と準備の手順を整理する専門メディアです。ここで案内するのは一般的な手続きの流れであり、個別の税務判断は税務署や税理士への確認を案内します。準備の順番もあわせて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kakutei-shinkoku/
+- https://reiclam.github.io/factory-1/kakutei-shinkoku/tool/
+- https://reiclam.github.io/factory-1/kakutei-shinkoku/guide1/
+- https://reiclam.github.io/factory-1/kakutei-shinkoku/guide2/
+- https://reiclam.github.io/factory-1/kakutei-shinkoku/plans/
+- https://reiclam.github.io/factory-1/kakutei-shinkoku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

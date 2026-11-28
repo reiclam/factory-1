@@ -1,0 +1,16 @@
+# 相続手続きチェック室
+
+> 相続手続きチェック室は、ご家族を亡くされた方のために、相続手続きの全体像と期限のある手続きを整理する専門メディアです。ここで案内するのは一般的な手続きの流れであり、個別の判断は税理士・司法書士・弁護士などの専門家への相談を案内します。期限のある手続きを中心に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/souzoku-check/
+- https://reiclam.github.io/factory-1/souzoku-check/tool/
+- https://reiclam.github.io/factory-1/souzoku-check/guide1/
+- https://reiclam.github.io/factory-1/souzoku-check/guide2/
+- https://reiclam.github.io/factory-1/souzoku-check/plans/
+- https://reiclam.github.io/factory-1/souzoku-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

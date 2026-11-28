@@ -1,0 +1,16 @@
+# AI洗濯機の適合室
+
+> AI洗濯機の適合室は、洗濯機の買い替えで一番多い失敗「入らなかった」を防ぐ専門メディアです。容量や機能の前に、防水パンの大きさ・蛇口の高さ・搬入経路の3点で、そもそも設置できる型を判定します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/sentakuki-fit/
+- https://reiclam.github.io/factory-1/sentakuki-fit/tool/
+- https://reiclam.github.io/factory-1/sentakuki-fit/guide1/
+- https://reiclam.github.io/factory-1/sentakuki-fit/guide2/
+- https://reiclam.github.io/factory-1/sentakuki-fit/plans/
+- https://reiclam.github.io/factory-1/sentakuki-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

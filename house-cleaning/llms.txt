@@ -1,0 +1,16 @@
+# AIハウスクリーニング計算室
+
+> AIハウスクリーニング計算室は、ハウスクリーニングの料金を、頼む場所と広さ、汚れの状態から計算する専門メディアです。自分でできる掃除との境目も示し、全部を頼まなくてもいい構成や、頼む場所を絞った場合の総額を先に比べられます。価格や条件は出典と確認日を併記した目安で示し、確認できないことは確認できないと書きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/house-cleaning/
+- https://reiclam.github.io/factory-1/house-cleaning/tool/
+- https://reiclam.github.io/factory-1/house-cleaning/guide1/
+- https://reiclam.github.io/factory-1/house-cleaning/guide2/
+- https://reiclam.github.io/factory-1/house-cleaning/plans/
+- https://reiclam.github.io/factory-1/house-cleaning/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

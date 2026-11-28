@@ -1,0 +1,16 @@
+# 初めて猫を飼う総額の相談室
+
+> 初めて猫を飼う総額の相談室は、猫を迎える前にかかるお金を、初期費用・毎月の費用・高齢期の医療費まで含めて計算する専門メディアです。猫は手がかからないと思われがちですが、寿命は15年以上になることもあります。飼う前にやめる判断も含めて、数字で一緒に考えます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/neko-first/
+- https://reiclam.github.io/factory-1/neko-first/tool/
+- https://reiclam.github.io/factory-1/neko-first/guide1/
+- https://reiclam.github.io/factory-1/neko-first/guide2/
+- https://reiclam.github.io/factory-1/neko-first/plans/
+- https://reiclam.github.io/factory-1/neko-first/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

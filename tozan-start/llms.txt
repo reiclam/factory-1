@@ -1,0 +1,16 @@
+# AI登山の始め方室
+
+> AI登山の始め方室は、登山を始めたい人のために、靴・ザック・レインウェアなど最初に必要な装備の総額を、行く山のレベルから計算する専門メディアです。安全に関わる装備は安さで削りません。一方で、最初から高山用の装備をそろえる必要もないことを、金額と一緒に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/tozan-start/
+- https://reiclam.github.io/factory-1/tozan-start/tool/
+- https://reiclam.github.io/factory-1/tozan-start/guide1/
+- https://reiclam.github.io/factory-1/tozan-start/guide2/
+- https://reiclam.github.io/factory-1/tozan-start/plans/
+- https://reiclam.github.io/factory-1/tozan-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

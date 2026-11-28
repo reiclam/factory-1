@@ -1,0 +1,16 @@
+# AI電子ピアノの相談室
+
+> AI電子ピアノの相談室は、子どもや大人のピアノ練習用に電子ピアノを選ぶ際の、鍵盤の質・ペダル・設置と総額を整理する専門メディアです。価格差の多くは鍵盤のタッチと音の再現性にあります。練習の目的と続ける期間から、過不足のない価格帯を選ぶための材料を提供します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/piano-denshi/
+- https://reiclam.github.io/factory-1/piano-denshi/tool/
+- https://reiclam.github.io/factory-1/piano-denshi/guide1/
+- https://reiclam.github.io/factory-1/piano-denshi/guide2/
+- https://reiclam.github.io/factory-1/piano-denshi/plans/
+- https://reiclam.github.io/factory-1/piano-denshi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# 出産準備の費用室
+
+> 出産準備の費用室は、初めての出産を迎える家庭のために、出産にかかる費用とベビー用品の総額を計算し、出産育児一時金（50万円）などの公的支援を差し引いた実質負担の目安を示す専門メディアです。用品は「生まれてからでも買えるもの」を分けて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shussan-junbi/
+- https://reiclam.github.io/factory-1/shussan-junbi/tool/
+- https://reiclam.github.io/factory-1/shussan-junbi/guide1/
+- https://reiclam.github.io/factory-1/shussan-junbi/guide2/
+- https://reiclam.github.io/factory-1/shussan-junbi/plans/
+- https://reiclam.github.io/factory-1/shussan-junbi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

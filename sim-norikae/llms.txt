@@ -1,0 +1,16 @@
+# AI格安SIM乗り換え室
+
+> AI格安SIM乗り換え室は、格安SIMへの乗り換えで月額がどう変わるかを、手数料や端末の扱いを含めた1年間の総額で計算する専門メディアです。データ使用量の実態に合わないプランでは差が小さくなるため、使い方から先に確認します。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/sim-norikae/
+- https://reiclam.github.io/factory-1/sim-norikae/tool/
+- https://reiclam.github.io/factory-1/sim-norikae/guide1/
+- https://reiclam.github.io/factory-1/sim-norikae/guide2/
+- https://reiclam.github.io/factory-1/sim-norikae/plans/
+- https://reiclam.github.io/factory-1/sim-norikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

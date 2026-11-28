@@ -1,0 +1,16 @@
+# AIロボット掃除機の適合室
+
+> AIロボット掃除機の適合室は、ロボット掃除機の失敗「段差で止まる」「カーペットに乗り上げられない」「ペットの毛で詰まる」を防ぐ専門メディアです。家の段差と床材、ペットの有無から、そもそも走れる条件かどうかを先に判定します。価格や条件は出典と確認日を併記した目安で示し、確認できないことは確認できないと書きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/soujiki-fit/
+- https://reiclam.github.io/factory-1/soujiki-fit/tool/
+- https://reiclam.github.io/factory-1/soujiki-fit/guide1/
+- https://reiclam.github.io/factory-1/soujiki-fit/guide2/
+- https://reiclam.github.io/factory-1/soujiki-fit/plans/
+- https://reiclam.github.io/factory-1/soujiki-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

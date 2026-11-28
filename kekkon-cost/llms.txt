@@ -1,0 +1,16 @@
+# 結婚式費用の相談室
+
+> 結婚式費用の相談室は、結婚を考え始めた二人のために、挙式披露宴の費用を招待人数と内容から計算し、婚約・結婚指輪や新婚旅行まで含めた「結婚全体の総額」を示す専門メディアです。式場の見積もりは人数と演出で大きく動くため、内訳の見方から案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kekkon-cost/
+- https://reiclam.github.io/factory-1/kekkon-cost/tool/
+- https://reiclam.github.io/factory-1/kekkon-cost/guide1/
+- https://reiclam.github.io/factory-1/kekkon-cost/guide2/
+- https://reiclam.github.io/factory-1/kekkon-cost/plans/
+- https://reiclam.github.io/factory-1/kekkon-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

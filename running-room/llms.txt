@@ -1,0 +1,16 @@
+# AIランニング相談室
+
+> AIランニング相談室は、ランニングを始めたい・大会に出たい人のために、シューズやウェアの初期費用と、大会エントリー費などの継続費用を合わせて計算する専門メディアです。シューズは消耗品で買い替えが続きます。その前提を隠さず、年間の総額で示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/running-room/
+- https://reiclam.github.io/factory-1/running-room/tool/
+- https://reiclam.github.io/factory-1/running-room/guide1/
+- https://reiclam.github.io/factory-1/running-room/guide2/
+- https://reiclam.github.io/factory-1/running-room/plans/
+- https://reiclam.github.io/factory-1/running-room/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# AIゴルフの始め方室
+
+> AIゴルフの始め方室は、ゴルフを始めたい人のために、クラブセットなどの初期費用と、練習場・レッスン・ラウンドにかかる継続費用を合わせて計算する専門メディアです。ゴルフは道具より後の費用が大きい趣味です。その全体像を先に示し、無理のない始め方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/golf-start/
+- https://reiclam.github.io/factory-1/golf-start/tool/
+- https://reiclam.github.io/factory-1/golf-start/guide1/
+- https://reiclam.github.io/factory-1/golf-start/guide2/
+- https://reiclam.github.io/factory-1/golf-start/plans/
+- https://reiclam.github.io/factory-1/golf-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

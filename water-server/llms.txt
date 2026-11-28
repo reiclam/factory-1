@@ -1,0 +1,16 @@
+# ウォーターサーバーの総額相談室
+
+> ウォーターサーバーの総額相談室は、サーバーを置く前にかかるお金を、水代・レンタル料・電気代・初期費用・解約金まで含めて計算する専門メディアです。「水代だけ」で比べると総額を見誤ります。飲む量から必要な本数を出し、買わない選択肢やペットボトルとの比較も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/water-server/
+- https://reiclam.github.io/factory-1/water-server/tool/
+- https://reiclam.github.io/factory-1/water-server/guide1/
+- https://reiclam.github.io/factory-1/water-server/guide2/
+- https://reiclam.github.io/factory-1/water-server/plans/
+- https://reiclam.github.io/factory-1/water-server/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

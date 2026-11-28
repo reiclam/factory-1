@@ -1,0 +1,16 @@
+# 葬儀費用チェック室
+
+> 葬儀費用チェック室は、葬儀の費用が分からず不安な方のために、形式ごとの費用の目安と内訳を整理する専門メディアです。急いで決めなければならない場面だからこそ、事前に目安を知っておくことで、落ち着いて選べるようになることを目指しています。無理に高額な形式を勧めることはありません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/sougi-cost/
+- https://reiclam.github.io/factory-1/sougi-cost/tool/
+- https://reiclam.github.io/factory-1/sougi-cost/guide1/
+- https://reiclam.github.io/factory-1/sougi-cost/guide2/
+- https://reiclam.github.io/factory-1/sougi-cost/plans/
+- https://reiclam.github.io/factory-1/sougi-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

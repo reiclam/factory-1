@@ -1,0 +1,16 @@
+# AIキャンプの始め方室
+
+> AIキャンプの始め方室は、これからキャンプを始めたい人のために、テント・寝袋・マットなど最初に必要な道具の総額を人数と季節から計算する専門メディアです。全部を一度にそろえる前提にはしません。レンタルで済む物と、買った方がいい物を分け、最小構成の金額から示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/camp-start/
+- https://reiclam.github.io/factory-1/camp-start/tool/
+- https://reiclam.github.io/factory-1/camp-start/guide1/
+- https://reiclam.github.io/factory-1/camp-start/guide2/
+- https://reiclam.github.io/factory-1/camp-start/plans/
+- https://reiclam.github.io/factory-1/camp-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

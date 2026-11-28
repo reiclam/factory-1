@@ -1,0 +1,16 @@
+# AI離乳食の進め方チェック室
+
+> AI離乳食の進め方チェック室は、離乳食を始める時期や進め方に迷う方のために、公的ガイドラインで示される月齢の目安と赤ちゃんの様子から、今の段階を確認する専門メディアです。成長には個人差が大きいため、月齢だけで判断せず、様子と合わせて考える進め方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/rinyushoku-room/
+- https://reiclam.github.io/factory-1/rinyushoku-room/tool/
+- https://reiclam.github.io/factory-1/rinyushoku-room/guide1/
+- https://reiclam.github.io/factory-1/rinyushoku-room/guide2/
+- https://reiclam.github.io/factory-1/rinyushoku-room/plans/
+- https://reiclam.github.io/factory-1/rinyushoku-room/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

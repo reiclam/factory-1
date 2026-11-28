@@ -1,0 +1,16 @@
+# AIコンタクトレンズの総額室
+
+> AIコンタクトレンズの総額室は、コンタクトレンズにかかるお金を、レンズ本体・ケア用品・定期検診の費用まで含めて計算する専門メディアです。コンタクトは眼科での処方と定期検診が前提の医療機器です。種類ごとの年間総額の違いを示し、目に合う範囲で無理のない選び方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/contact-lens/
+- https://reiclam.github.io/factory-1/contact-lens/tool/
+- https://reiclam.github.io/factory-1/contact-lens/guide1/
+- https://reiclam.github.io/factory-1/contact-lens/guide2/
+- https://reiclam.github.io/factory-1/contact-lens/plans/
+- https://reiclam.github.io/factory-1/contact-lens/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

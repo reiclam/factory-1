@@ -1,0 +1,16 @@
+# 初めて犬を飼う総額の相談室
+
+> 初めて犬を飼う総額の相談室は、犬を迎える前にかかるお金を、初期費用・毎月の費用・年齢とともに増える医療費まで含めて計算する専門メディアです。かわいいだけで決めず、寿命まで責任を持てるかを数字で確認し、飼わない判断も含めて一緒に考えます。迎えた後の暮らしの変化まで含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/inu-first/
+- https://reiclam.github.io/factory-1/inu-first/tool/
+- https://reiclam.github.io/factory-1/inu-first/guide1/
+- https://reiclam.github.io/factory-1/inu-first/guide2/
+- https://reiclam.github.io/factory-1/inu-first/plans/
+- https://reiclam.github.io/factory-1/inu-first/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# 家事代行の相談室
+
+> 家事代行の相談室は、掃除や料理などの家事代行を検討する人のために、時間単価・1回あたりの時間・利用頻度から月の総額を計算する専門メディアです。初回お試しの安さではなく、続けたときの通常料金と、頼む範囲の決め方を案内します。自分でやった方がいい家事との線引きも含めて考えます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kaji-daikou/
+- https://reiclam.github.io/factory-1/kaji-daikou/tool/
+- https://reiclam.github.io/factory-1/kaji-daikou/guide1/
+- https://reiclam.github.io/factory-1/kaji-daikou/guide2/
+- https://reiclam.github.io/factory-1/kaji-daikou/plans/
+- https://reiclam.github.io/factory-1/kaji-daikou/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

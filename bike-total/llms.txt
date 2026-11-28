@@ -1,0 +1,16 @@
+# AIバイク総額の計算室
+
+> AIバイク総額の計算室は、バイク本体の価格だけでは見えない教習費用・登録費用・ヘルメットなどの装備を含めた乗り出し総額を計算する専門メディアです。免許を持っていない人向けに、免許取得から始める場合の総額も合わせて示します。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/bike-total/
+- https://reiclam.github.io/factory-1/bike-total/tool/
+- https://reiclam.github.io/factory-1/bike-total/guide1/
+- https://reiclam.github.io/factory-1/bike-total/guide2/
+- https://reiclam.github.io/factory-1/bike-total/plans/
+- https://reiclam.github.io/factory-1/bike-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

@@ -1,0 +1,16 @@
+# AI釣りの始め方室
+
+> AI釣りの始め方室は、釣りを始めたい人のために、竿やリールなどの道具の総額を、行く場所（堤防・川・船）から計算する専門メディアです。釣りは安く始められますが、安全のためのライフジャケットは外しません。場所ごとに必要な道具が違うことも、金額と一緒に示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/tsuri-start/
+- https://reiclam.github.io/factory-1/tsuri-start/tool/
+- https://reiclam.github.io/factory-1/tsuri-start/guide1/
+- https://reiclam.github.io/factory-1/tsuri-start/guide2/
+- https://reiclam.github.io/factory-1/tsuri-start/plans/
+- https://reiclam.github.io/factory-1/tsuri-start/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

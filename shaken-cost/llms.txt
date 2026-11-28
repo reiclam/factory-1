@@ -1,0 +1,16 @@
+# AI車検費用の計算室
+
+> AI車検費用の計算室は、車検の見積もりを見ても「結局いくらかかるのか」が分かりにくい人のために、法律で決まった費用と、整備の内容で変わる費用を分けて総額の目安を示す専門メディアです。不要な整備は外し、必要な整備は理由と一緒に並べます。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shaken-cost/
+- https://reiclam.github.io/factory-1/shaken-cost/tool/
+- https://reiclam.github.io/factory-1/shaken-cost/guide1/
+- https://reiclam.github.io/factory-1/shaken-cost/guide2/
+- https://reiclam.github.io/factory-1/shaken-cost/plans/
+- https://reiclam.github.io/factory-1/shaken-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

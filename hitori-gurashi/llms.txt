@@ -1,0 +1,16 @@
+# 一人暮らし初期費用の計算室
+
+> 一人暮らし初期費用の計算室は、初めての一人暮らしを始める人のために、賃貸契約の初期費用・家具家電・日用品・引っ越し代までを項目ごとに計算する専門メディアです。「家賃の何か月分」という曖昧な言い方ではなく、敷金・礼金・仲介手数料などの内訳から総額を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/hitori-gurashi/
+- https://reiclam.github.io/factory-1/hitori-gurashi/tool/
+- https://reiclam.github.io/factory-1/hitori-gurashi/guide1/
+- https://reiclam.github.io/factory-1/hitori-gurashi/guide2/
+- https://reiclam.github.io/factory-1/hitori-gurashi/plans/
+- https://reiclam.github.io/factory-1/hitori-gurashi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

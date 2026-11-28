@@ -1,0 +1,16 @@
+# 宅配食・ミールキットの相談室
+
+> 宅配食・ミールキットの相談室は、冷凍の宅配食やミールキットを検討する人のために、1食あたりの価格・送料・月に食べる食数から月の総額を計算する専門メディアです。全部の食事を置き換える前提ではなく、自炊や外食と組み合わせた現実的な使い方と、頼まない方がいい場合も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/takuhaishoku/
+- https://reiclam.github.io/factory-1/takuhaishoku/tool/
+- https://reiclam.github.io/factory-1/takuhaishoku/guide1/
+- https://reiclam.github.io/factory-1/takuhaishoku/guide2/
+- https://reiclam.github.io/factory-1/takuhaishoku/plans/
+- https://reiclam.github.io/factory-1/takuhaishoku/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

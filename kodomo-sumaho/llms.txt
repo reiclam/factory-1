@@ -1,0 +1,16 @@
+# AI子どもスマホの相談室
+
+> AI子どもスマホの相談室は、子どもにスマートフォンを持たせる時期、機種、利用ルールの判断を支援する専門メディアです。周りの子が持ち始める時期ほど焦りやすくなりますが、防犯の必要性と家庭のルール作りが先決です。持たせる・まだ持たせない、両方の判断材料を提供します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kodomo-sumaho/
+- https://reiclam.github.io/factory-1/kodomo-sumaho/tool/
+- https://reiclam.github.io/factory-1/kodomo-sumaho/guide1/
+- https://reiclam.github.io/factory-1/kodomo-sumaho/guide2/
+- https://reiclam.github.io/factory-1/kodomo-sumaho/plans/
+- https://reiclam.github.io/factory-1/kodomo-sumaho/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

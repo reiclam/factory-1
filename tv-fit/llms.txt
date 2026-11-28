@@ -1,0 +1,16 @@
+# AIテレビのサイズ室
+
+> AIテレビのサイズ室は、テレビの買い替えで多い失敗「大きすぎた」「小さくて見にくい」を防ぐ専門メディアです。ソファから画面までの距離と、テレビ台や壁の幅から、無理のないインチ数を先に計算し、その範囲でだけ機種を比べられるようにします。価格や条件は出典と確認日を併記した目安で示し、確認できないことは確認できないと書きます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/tv-fit/
+- https://reiclam.github.io/factory-1/tv-fit/tool/
+- https://reiclam.github.io/factory-1/tv-fit/guide1/
+- https://reiclam.github.io/factory-1/tv-fit/guide2/
+- https://reiclam.github.io/factory-1/tv-fit/plans/
+- https://reiclam.github.io/factory-1/tv-fit/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

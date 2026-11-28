@@ -1,0 +1,16 @@
+# AIサブスク整理室
+
+> AIサブスク整理室は、動画・音楽・クラウドなどの定期課金サービスを棚卸しし、月額と年額の合計を先に出す専門メディアです。使っていないサービスを見つけることが目的で、解約を急がせるのではなく、使用頻度と合わせて判断できる形で示します。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/subsc-seiri/
+- https://reiclam.github.io/factory-1/subsc-seiri/tool/
+- https://reiclam.github.io/factory-1/subsc-seiri/guide1/
+- https://reiclam.github.io/factory-1/subsc-seiri/guide2/
+- https://reiclam.github.io/factory-1/subsc-seiri/plans/
+- https://reiclam.github.io/factory-1/subsc-seiri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。

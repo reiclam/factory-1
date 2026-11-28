@@ -1,0 +1,16 @@
+# AIカーリース比較室
+
+> AIカーリース比較室は、カーリースの月額表示だけでは比べられない「5年間の総支払額」を、購入の場合と並べて計算する専門メディアです。車検や税金が月額に含まれるかどうかで結論が変わるため、含まれる費用の範囲をそろえて比較します。どのページでも、価格には出典と確認日を併記し、あくまで目安であることが分かる形で示しています。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-lease-vs/
+- https://reiclam.github.io/factory-1/car-lease-vs/tool/
+- https://reiclam.github.io/factory-1/car-lease-vs/guide1/
+- https://reiclam.github.io/factory-1/car-lease-vs/guide2/
+- https://reiclam.github.io/factory-1/car-lease-vs/plans/
+- https://reiclam.github.io/factory-1/car-lease-vs/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、ページ内に記載の出典と確認日もあわせて引用してください。
