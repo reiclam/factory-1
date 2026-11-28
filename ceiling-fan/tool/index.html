@@ -9,13 +9,13 @@ function helped(a,e){try{var p={site:'ceiling-fan',action_type:a};for(var k in e
 <header><a class="logo" href="../index.html">AIシーリングファンの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">設置条件</a><a href="../guide2/index.html">使い方の基礎</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
 <h1>シーリングファン設置、いくら｜総額計算</h1>
 <p>状態に近いボタンを押すと、必要な作業を合わせた総額の目安が切り替わります。金額は相場の目安（出典なし・要確認）です。</p>
-<div class="answer"><div>まず答え（ファンだけを設置の場合）</div><div class="big" id="total">総額の目安 83,000円</div><div id="detail">シーリングファン本体（照明なし） 36,000円 ＋ 設置工事 16,000円 ＋ 天井補強の追加 24,000円 ＋ 延長パイプ追加 7,000円</div><div id="snote" style="margin-top:8px">補強なしで付けられる天井の構成です。</div></div>
+<div class="answer"><div>まず答え（ファンだけを設置の場合）</div><div class="big" id="total">総額の目安 59,000円</div><div id="detail">シーリングファン本体（照明なし） 36,000円 ＋ 設置工事 16,000円 ＋ 延長パイプ追加 7,000円</div><div id="snote" style="margin-top:8px">補強なしで付けられる天井の構成です。</div></div>
 <p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
 <div id="scns"><button class="scn" data-tags="fan" data-note="補強なしで付けられる天井の構成です。">ファンだけを設置</button><button class="scn" data-tags="light" data-note="延長パイプまで含めた構成です。">ファン付き照明を設置</button><button class="scn" data-tags="fanplus" data-note="天井補強と調整まで含めた構成です。">補強してファンを設置</button></div>
 <h2>内訳の単価（目安）</h2>
 <table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>シーリングファン本体（照明なし）</td><td>36,000円</td><td>羽根だけの標準的なタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>ファン付きシーリングライト本体</td><td>42,000円</td><td>照明と一体になったタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>設置工事</td><td>16,000円</td><td>配線器具への取り付けと試運転</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>天井補強の追加</td><td>24,000円</td><td>下地の強さが足りない場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>設置後のバランス調整</td><td>10,000円</td><td>揺れの微調整と再確認</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>延長パイプ追加</td><td>7,000円</td><td>天井が高く羽根の位置を下げる場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
 <p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
-<script>var ITEMS=[{"name": "シーリングファン本体（照明なし）", "price": 36000, "tags": ["fan", "fanplus"]}, {"name": "ファン付きシーリングライト本体", "price": 42000, "tags": ["light"]}, {"name": "設置工事", "price": 16000, "tags": ["fan", "light", "fanplus"]}, {"name": "天井補強の追加", "price": 24000, "tags": ["fan", "fanplus"]}, {"name": "設置後のバランス調整", "price": 10000, "tags": ["fanplus"]}, {"name": "延長パイプ追加", "price": 7000, "tags": ["fan", "light"]}];
+<script>var ITEMS=[{"name": "シーリングファン本体（照明なし）", "price": 36000, "tags": ["fan", "fanplus"]}, {"name": "ファン付きシーリングライト本体", "price": 42000, "tags": ["light"]}, {"name": "設置工事", "price": 16000, "tags": ["fan", "light", "fanplus"]}, {"name": "天井補強の追加", "price": 24000, "tags": ["fanplus"]}, {"name": "設置後のバランス調整", "price": 10000, "tags": ["fanplus"]}, {"name": "延長パイプ追加", "price": 7000, "tags": ["fan", "light"]}];
 function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
 var total=sel.reduce(function(s,i){return s+i.price},0);
 document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
