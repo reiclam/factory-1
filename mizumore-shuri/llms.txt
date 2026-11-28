@@ -1,0 +1,16 @@
+# AI水漏れ修理の相談室
+
+> AI水漏れ修理の相談室は、キッチン・洗面・浴室・トイレまわりの水漏れについて、部品交換で済むのか、本体や配管まで手を入れるのかを先に分け、総額の目安を計算する専門メディアです。水漏れは「とりあえず業者を呼ぶ」前に、止水栓で止めて漏れの場所を特定するだけで、頼む作業が小さくなることが多いトラブルです。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/mizumore-shuri/
+- https://reiclam.github.io/factory-1/mizumore-shuri/tool/
+- https://reiclam.github.io/factory-1/mizumore-shuri/guide1/
+- https://reiclam.github.io/factory-1/mizumore-shuri/guide2/
+- https://reiclam.github.io/factory-1/mizumore-shuri/plans/
+- https://reiclam.github.io/factory-1/mizumore-shuri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

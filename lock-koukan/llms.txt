@@ -1,0 +1,16 @@
+# AI鍵交換の相談室
+
+> AI鍵交換の相談室は、引っ越しや鍵の紛失をきっかけに玄関の鍵交換を考える人のために、交換する部品の範囲ごとに総額を示す専門メディアです。防犯性能の高い鍵が全ての家に必要とは限らないことも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/lock-koukan/
+- https://reiclam.github.io/factory-1/lock-koukan/tool/
+- https://reiclam.github.io/factory-1/lock-koukan/guide1/
+- https://reiclam.github.io/factory-1/lock-koukan/guide2/
+- https://reiclam.github.io/factory-1/lock-koukan/plans/
+- https://reiclam.github.io/factory-1/lock-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

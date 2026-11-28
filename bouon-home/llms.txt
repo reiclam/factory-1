@@ -1,0 +1,16 @@
+# AI防音の相談室
+
+> AI防音の相談室は、外の交通音や近隣の生活音、自分の家の音漏れに悩む人のために、防音対策の総額を音の入口から整理する専門メディアです。音は一番弱い場所から入るため、壁だけを強くしても窓が弱ければ効果は限られます。対策の順番を間違えると、大きな費用が無駄になります。音の種類と悩みの方向から、正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/bouon-home/
+- https://reiclam.github.io/factory-1/bouon-home/tool/
+- https://reiclam.github.io/factory-1/bouon-home/guide1/
+- https://reiclam.github.io/factory-1/bouon-home/guide2/
+- https://reiclam.github.io/factory-1/bouon-home/plans/
+- https://reiclam.github.io/factory-1/bouon-home/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

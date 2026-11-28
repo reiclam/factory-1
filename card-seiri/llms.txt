@@ -1,0 +1,16 @@
+# AIカード整理の相談室
+
+> AIカード整理の相談室は、キャンペーンでカードが増えすぎた人のために、使っていないカードの洗い出しと解約の順番を案内する専門メディアです。全部を解約する必要はなく、役割が重なるものだけを減らす考え方を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/card-seiri/
+- https://reiclam.github.io/factory-1/card-seiri/tool/
+- https://reiclam.github.io/factory-1/card-seiri/guide1/
+- https://reiclam.github.io/factory-1/card-seiri/guide2/
+- https://reiclam.github.io/factory-1/card-seiri/plans/
+- https://reiclam.github.io/factory-1/card-seiri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ルーフまわりの総額計算｜AIルーフキャリアの相談室</title><meta name="description" content="運びたい物を選ぶと、土台と取付まで含めた総額の目安が切り替わります。適合は車種ごとの確認が必要です。"><link rel="canonical" href="https://reiclam.github.io/factory-1/roof-carrier/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AIルーフキャリアの相談室"><meta property="og:title" content="ルーフまわりの総額計算｜AIルーフキャリアの相談室"><meta property="og:description" content="運びたい物を選ぶと、土台と取付まで含めた総額の目安が切り替わります。適合は車種ごとの確認が必要です。"><meta property="og:url" content="https://reiclam.github.io/factory-1/roof-carrier/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AIルーフキャリアの相談室", "url": "https://reiclam.github.io/factory-1/roof-carrier/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'roof-carrier'});
+function helped(a,e){try{var p={site:'roof-carrier',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'roof-carrier'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AIルーフキャリアの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">総額の内訳</a><a href="../guide2/index.html">代替案の比較</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>ルーフまわりの総額計算</h1>
+<p>運びたい物を選ぶと、土台と取付まで含めた総額の目安が切り替わります。適合は車種ごとの確認が必要です。</p>
+<div class="answer"><div>まず答え（ベースキャリアのみの場合）</div><div class="big" id="total">総額の目安 28,000円</div><div id="detail">ベースキャリア（車種別フット＋バー） 28,000円</div><div id="snote" style="margin-top:8px">土台だけ先に付け、載せる物は後から決める場合の総額です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="base" data-note="土台だけ先に付け、載せる物は後から決める場合の総額です。">ベースキャリアのみ</button><button class="scn" data-tags="box" data-note="土台とボックス、取付まで含めた総額です。">ルーフボックス一式</button><button class="scn" data-tags="bike" data-note="土台とサイクルキャリア、取付まで含めた総額です。">自転車を積む</button><button class="scn" data-tags="ski" data-note="土台とアタッチメント、取付まで含めた総額です。">スキー・ボードを積む</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>ベースキャリア（車種別フット＋バー）</td><td>28,000円</td><td>全ての土台になる専用部品</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>ルーフボックス（中型）</td><td>58,000円</td><td>雨と防犯に強い密閉型</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>サイクルキャリア（自転車1台分）</td><td>19,800円</td><td>フレームを固定するタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>スキー・スノーボード用アタッチメント</td><td>16,500円</td><td>板をむき出しで運ぶタイプ</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>取付工賃</td><td>6,600円</td><td>ベースと本体の取付作業</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "ベースキャリア（車種別フット＋バー）", "price": 28000, "tags": ["base", "box", "bike", "ski"]}, {"name": "ルーフボックス（中型）", "price": 58000, "tags": ["box"]}, {"name": "サイクルキャリア（自転車1台分）", "price": 19800, "tags": ["bike"]}, {"name": "スキー・スノーボード用アタッチメント", "price": 16500, "tags": ["ski"]}, {"name": "取付工賃", "price": 6600, "tags": ["box", "bike", "ski"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AIルーフキャリアの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

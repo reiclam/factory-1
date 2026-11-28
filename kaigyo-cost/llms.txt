@@ -1,0 +1,16 @@
+# AI開業手続きの相談室
+
+> AI開業手続きの相談室は、個人事業を始めようとする人のために、開業届などの手続きの順番と、会計ソフトや相談など初期費用の目安を案内する専門メディアです。届出自体は無料であることを先に示し、不要な代行費用を払わなくてよいことも正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kaigyo-cost/
+- https://reiclam.github.io/factory-1/kaigyo-cost/tool/
+- https://reiclam.github.io/factory-1/kaigyo-cost/guide1/
+- https://reiclam.github.io/factory-1/kaigyo-cost/guide2/
+- https://reiclam.github.io/factory-1/kaigyo-cost/plans/
+- https://reiclam.github.io/factory-1/kaigyo-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

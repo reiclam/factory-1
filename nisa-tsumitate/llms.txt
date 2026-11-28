@@ -1,0 +1,16 @@
+# AIつみたて額の決め方相談室
+
+> AIつみたて額の決め方相談室は、NISAを始めたいが毎月いくら積み立てればよいか分からない人のために、家計の余裕と生活費の備えから金額の決め方を案内する専門メディアです。枠を使い切ることを目標にせず、今は始めなくてよい人にはその結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/nisa-tsumitate/
+- https://reiclam.github.io/factory-1/nisa-tsumitate/tool/
+- https://reiclam.github.io/factory-1/nisa-tsumitate/guide1/
+- https://reiclam.github.io/factory-1/nisa-tsumitate/guide2/
+- https://reiclam.github.io/factory-1/nisa-tsumitate/plans/
+- https://reiclam.github.io/factory-1/nisa-tsumitate/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

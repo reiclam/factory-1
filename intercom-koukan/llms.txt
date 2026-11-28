@@ -1,0 +1,16 @@
+# AIインターホン交換の相談室
+
+> AIインターホン交換の相談室は、音が聞き取りにくくなった・画面が暗くなったインターホンの交換を考える人のために、機能ごとの本体と工事の総額を示す専門メディアです。留守中の確認が要らない家にまで高い機種は勧めません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/intercom-koukan/
+- https://reiclam.github.io/factory-1/intercom-koukan/tool/
+- https://reiclam.github.io/factory-1/intercom-koukan/guide1/
+- https://reiclam.github.io/factory-1/intercom-koukan/guide2/
+- https://reiclam.github.io/factory-1/intercom-koukan/plans/
+- https://reiclam.github.io/factory-1/intercom-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

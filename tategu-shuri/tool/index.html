@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>建具修理の総額計算｜AI建具修理の相談室</title><meta name="description" content="引き戸の動きの悪さか、ふすま・障子の張替えかで作業が変わります。直したい建具に合わせて選んでください。"><link rel="canonical" href="https://reiclam.github.io/factory-1/tategu-shuri/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI建具修理の相談室"><meta property="og:title" content="建具修理の総額計算｜AI建具修理の相談室"><meta property="og:description" content="引き戸の動きの悪さか、ふすま・障子の張替えかで作業が変わります。直したい建具に合わせて選んでください。"><meta property="og:url" content="https://reiclam.github.io/factory-1/tategu-shuri/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI建具修理の相談室", "url": "https://reiclam.github.io/factory-1/tategu-shuri/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'tategu-shuri'});
+function helped(a,e){try{var p={site:'tategu-shuri',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'tategu-shuri'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI建具修理の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">引き戸の原因</a><a href="../guide2/index.html">張替えの見積もり</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>建具修理の総額計算</h1>
+<p>引き戸の動きの悪さか、ふすま・障子の張替えかで作業が変わります。直したい建具に合わせて選んでください。</p>
+<div class="answer"><div>まず答え（戸車の交換の場合）</div><div class="big" id="total">総額の目安 10,000円</div><div id="detail">出張・調整の基本料 4,000円 ＋ 戸車の交換 6,000円</div><div id="snote" style="margin-top:8px">引き戸が重い・途中で止まる場合の基本修理です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="base,wheel" data-note="引き戸が重い・途中で止まる場合の基本修理です。">戸車の交換</button><button class="scn" data-tags="base,rail,wheel" data-note="レール側の傷みも進んでいる場合です。">レール補修＋戸車交換</button><button class="scn" data-tags="base,fusuma" data-note="破れや日焼けが目立つふすまの張替えです。">ふすま2枚の張替え</button><button class="scn" data-tags="base,shoji" data-note="破れた障子紙の張替えです。">障子2枚の張替え</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>出張・調整の基本料</td><td>4,000円</td><td>市内・日中の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>戸車の交換</td><td>6,000円</td><td>引き戸の動きが重い・ガタつく場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>レールの補修</td><td>9,000円</td><td>敷居レールの傷みや浮きの補修</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>ふすまの張替え（2枚分）</td><td>14,000円</td><td>一般的な紙タイプの目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>障子の張替え（2枚分）</td><td>10,000円</td><td>一般的な紙タイプの目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "出張・調整の基本料", "price": 4000, "tags": ["base"]}, {"name": "戸車の交換", "price": 6000, "tags": ["wheel"]}, {"name": "レールの補修", "price": 9000, "tags": ["rail"]}, {"name": "ふすまの張替え（2枚分）", "price": 14000, "tags": ["fusuma"]}, {"name": "障子の張替え（2枚分）", "price": 10000, "tags": ["shoji"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI建具修理の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

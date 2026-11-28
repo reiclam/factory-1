@@ -1,0 +1,16 @@
+# AIねんきん定期便の読み方室
+
+> AIねんきん定期便の読み方室は、毎年届くねんきん定期便をなんとなく保管している人のために、見るべき欄と記録の確認方法を案内する専門メディアです。見込み額は前提で変わることも含めて示し、記録の誤りに気づくための読み方を整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/nenkin-teikibin/
+- https://reiclam.github.io/factory-1/nenkin-teikibin/tool/
+- https://reiclam.github.io/factory-1/nenkin-teikibin/guide1/
+- https://reiclam.github.io/factory-1/nenkin-teikibin/guide2/
+- https://reiclam.github.io/factory-1/nenkin-teikibin/plans/
+- https://reiclam.github.io/factory-1/nenkin-teikibin/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

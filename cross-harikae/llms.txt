@@ -1,0 +1,16 @@
+# AIクロス張替えの相談室
+
+> AIクロス張替えの相談室は、壁紙の汚れや日焼け、子どもの落書きやペットの傷から張替えを考えている人のために、総額を面積と下地の状態から整理する専門メディアです。クロス張替えは単価が小さく見えても、部屋数と下地補修で総額が大きく変わります。一面だけの部分張替えで済む場合も多く、その場合は部屋全体の工事を急がなくていいとお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/cross-harikae/
+- https://reiclam.github.io/factory-1/cross-harikae/tool/
+- https://reiclam.github.io/factory-1/cross-harikae/guide1/
+- https://reiclam.github.io/factory-1/cross-harikae/guide2/
+- https://reiclam.github.io/factory-1/cross-harikae/plans/
+- https://reiclam.github.io/factory-1/cross-harikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

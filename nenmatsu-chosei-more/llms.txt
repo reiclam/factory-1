@@ -1,0 +1,16 @@
+# AI年末調整の漏れチェック室
+
+> AI年末調整の漏れチェック室は、会社員の年末調整で控除の申告を出し忘れた人のために、漏れやすい控除の確認ポイントと、確定申告で取り戻す場合の進め方と費用の目安を整理する専門メディアです。勤務先への再申告ができるかどうかも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/nenmatsu-chosei-more/
+- https://reiclam.github.io/factory-1/nenmatsu-chosei-more/tool/
+- https://reiclam.github.io/factory-1/nenmatsu-chosei-more/guide1/
+- https://reiclam.github.io/factory-1/nenmatsu-chosei-more/guide2/
+- https://reiclam.github.io/factory-1/nenmatsu-chosei-more/plans/
+- https://reiclam.github.io/factory-1/nenmatsu-chosei-more/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

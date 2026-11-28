@@ -1,0 +1,16 @@
+# AIトイレつまりの相談室
+
+> AIトイレつまりの相談室は、トイレが詰まったときに、自分で直せる範囲か、業者に頼むならどの作業になるかを先に分け、総額の目安を示す専門メディアです。トイレのつまりは原因によって作業がまったく違い、溶ける物か溶けない物かを見分けるだけで、無駄な作業料を避けられます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/toilet-tsumari/
+- https://reiclam.github.io/factory-1/toilet-tsumari/tool/
+- https://reiclam.github.io/factory-1/toilet-tsumari/guide1/
+- https://reiclam.github.io/factory-1/toilet-tsumari/guide2/
+- https://reiclam.github.io/factory-1/toilet-tsumari/plans/
+- https://reiclam.github.io/factory-1/toilet-tsumari/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

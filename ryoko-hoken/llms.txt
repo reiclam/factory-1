@@ -1,0 +1,16 @@
+# AI旅行保険の相談室
+
+> AI旅行保険の相談室は、海外旅行や国内旅行を控えた人のために、旅行保険の要否とクレジットカード付帯保険との重なりを整理する専門メディアです。付帯で足りる人には追加は不要と正直に案内し、足りない部分だけを入る考え方を示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/ryoko-hoken/
+- https://reiclam.github.io/factory-1/ryoko-hoken/tool/
+- https://reiclam.github.io/factory-1/ryoko-hoken/guide1/
+- https://reiclam.github.io/factory-1/ryoko-hoken/guide2/
+- https://reiclam.github.io/factory-1/ryoko-hoken/plans/
+- https://reiclam.github.io/factory-1/ryoko-hoken/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AIレンジフードの相談室
+
+> AIレンジフードの相談室は、換気扇の音の大きさや油汚れの落ちにくさ、吸い込みの弱さに悩む人のために、レンジフード交換の総額を幅と排気方式から整理する専門メディアです。レンジフードは幅の規格とダクトの位置が条件になり、合わない製品は設置できません。フィルター掃除と内部清掃で改善する場合もあり、その場合は交換を急がなくていいとお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/range-hood/
+- https://reiclam.github.io/factory-1/range-hood/tool/
+- https://reiclam.github.io/factory-1/range-hood/guide1/
+- https://reiclam.github.io/factory-1/range-hood/guide2/
+- https://reiclam.github.io/factory-1/range-hood/plans/
+- https://reiclam.github.io/factory-1/range-hood/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI廃車の相談室
+
+> AI廃車の相談室は、乗らなくなった車を廃車にするときの費用と手続きを計算する専門メディアです。廃車は「お金がかかるもの」と思われがちですが、手続きの進め方で総額は変わり、車の状態によっては買い取ってもらえる場合もあります。抹消登録の種類の違いから、損をしない進め方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/haisha-cost/
+- https://reiclam.github.io/factory-1/haisha-cost/tool/
+- https://reiclam.github.io/factory-1/haisha-cost/guide1/
+- https://reiclam.github.io/factory-1/haisha-cost/guide2/
+- https://reiclam.github.io/factory-1/haisha-cost/plans/
+- https://reiclam.github.io/factory-1/haisha-cost/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

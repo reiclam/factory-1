@@ -1,0 +1,16 @@
+# AI残価設定ローンの相談室
+
+> AI残価設定ローンの相談室は、残価設定型の支払い方法について、仕組みと終了時の選択肢を理解してから判断する専門メディアです。月々の支払いが下がる代わりに、契約終了時に残りの金額への対応が必要になります。走行距離や車の状態で精算が発生する条件も含め、合う人と合わない人を切り分けます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/zanka-loan/
+- https://reiclam.github.io/factory-1/zanka-loan/tool/
+- https://reiclam.github.io/factory-1/zanka-loan/guide1/
+- https://reiclam.github.io/factory-1/zanka-loan/guide2/
+- https://reiclam.github.io/factory-1/zanka-loan/plans/
+- https://reiclam.github.io/factory-1/zanka-loan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

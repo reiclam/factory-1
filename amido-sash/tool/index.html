@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>網戸・サッシ修理の総額計算｜AI網戸・サッシの相談室</title><meta name="description" content="不調に近いボタンを押すと、部品と作業を合わせた総額の目安が切り替わります。"><link rel="canonical" href="https://reiclam.github.io/factory-1/amido-sash/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI網戸・サッシの相談室"><meta property="og:title" content="網戸・サッシ修理の総額計算｜AI網戸・サッシの相談室"><meta property="og:description" content="不調に近いボタンを押すと、部品と作業を合わせた総額の目安が切り替わります。"><meta property="og:url" content="https://reiclam.github.io/factory-1/amido-sash/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI網戸・サッシの相談室", "url": "https://reiclam.github.io/factory-1/amido-sash/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'amido-sash'});
+function helped(a,e){try{var p={site:'amido-sash',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'amido-sash'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI網戸・サッシの相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">原因ガイド</a><a href="../guide2/index.html">網選びガイド</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>網戸・サッシ修理の総額計算</h1>
+<p>不調に近いボタンを押すと、部品と作業を合わせた総額の目安が切り替わります。</p>
+<div class="answer"><div>まず答え（網だけ張替えの場合）</div><div class="big" id="total">総額の目安 5,500円</div><div id="detail">網戸の網張替え（1枚） 5,500円</div><div id="snote" style="margin-top:8px">枠が健全な場合の構成です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="ami" data-note="枠が健全な場合の構成です。">網だけ張替え</button><button class="scn" data-tags="kodo" data-note="戸車と錠と気密材を合わせる構成です。">滑りと鍵を直す</button><button class="scn" data-tags="frame" data-note="大きな工事になる構成です。">サッシ枠を交換</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>網戸の網張替え（1枚）</td><td>5,500円</td><td>枠を活かして網だけ替える作業</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>網戸本体の交換（1枚）</td><td>14,000円</td><td>枠ごと新しい網戸にする場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>戸車の交換と調整</td><td>8,000円</td><td>引き戸の滑りを直す作業</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>クレセント錠の交換</td><td>6,500円</td><td>窓の鍵の交換作業</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>サッシ枠の交換工事（1か所）</td><td>68,000円</td><td>枠の腐食やゆがみがある場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>気密材の交換と調整</td><td>5,000円</td><td>すき間風対策の部材交換</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "網戸の網張替え（1枚）", "price": 5500, "tags": ["ami"]}, {"name": "網戸本体の交換（1枚）", "price": 14000, "tags": ["ami-new"]}, {"name": "戸車の交換と調整", "price": 8000, "tags": ["kodo"]}, {"name": "クレセント錠の交換", "price": 6500, "tags": ["kodo"]}, {"name": "サッシ枠の交換工事（1か所）", "price": 68000, "tags": ["frame"]}, {"name": "気密材の交換と調整", "price": 5000, "tags": ["kodo", "frame"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI網戸・サッシの相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

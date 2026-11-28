@@ -1,0 +1,16 @@
+# AI車のサブスク相談室
+
+> AI車のサブスク相談室は、月額定額で車を使うサブスクリプションが自分に合うかを判定する専門メディアです。税金や車検が月額に含まれる分かりやすさがある一方、走行距離の制限や中途解約の条件など、合わない人には不利な点もあります。買う場合の総額と並べて、条件で判定します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-subscription/
+- https://reiclam.github.io/factory-1/car-subscription/tool/
+- https://reiclam.github.io/factory-1/car-subscription/guide1/
+- https://reiclam.github.io/factory-1/car-subscription/guide2/
+- https://reiclam.github.io/factory-1/car-subscription/plans/
+- https://reiclam.github.io/factory-1/car-subscription/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI自動車保険の見直し相談室
+
+> AI自動車保険の見直し相談室は、車の任意保険の更新前に、補償の組み合わせと年額の関係を計算する専門メディアです。保険料を下げることだけが目的ではありません。対人・対物のように削れない補償と、車の年式によっては見直せる車両保険を分け、根拠を持って選べるようにします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-hoken-minaoshi/
+- https://reiclam.github.io/factory-1/car-hoken-minaoshi/tool/
+- https://reiclam.github.io/factory-1/car-hoken-minaoshi/guide1/
+- https://reiclam.github.io/factory-1/car-hoken-minaoshi/guide2/
+- https://reiclam.github.io/factory-1/car-hoken-minaoshi/plans/
+- https://reiclam.github.io/factory-1/car-hoken-minaoshi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

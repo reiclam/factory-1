@@ -1,0 +1,16 @@
+# AIドライブレコーダーの相談室
+
+> AIドライブレコーダーの相談室は、ドライブレコーダーを付ける前に、本体・取付工賃・配線部品まで含めた総額を計算する専門メディアです。前方のみで足りる人、前後が必要な人、駐車中の監視まで要る人で、必要な構成は違います。煽り運転への不安だけで過剰な構成を買わないよう、使い方から逆算して案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/drive-recorder/
+- https://reiclam.github.io/factory-1/drive-recorder/tool/
+- https://reiclam.github.io/factory-1/drive-recorder/guide1/
+- https://reiclam.github.io/factory-1/drive-recorder/guide2/
+- https://reiclam.github.io/factory-1/drive-recorder/plans/
+- https://reiclam.github.io/factory-1/drive-recorder/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI国民健康保険料の相談室
+
+> AI国民健康保険料の相談室は、退職して国民健康保険に入った人や自営業の人のために、保険料の軽減制度の仕組みと明細の読み方を案内する専門メディアです。軽減は自動で適用される部分と、申請する減免があることを分けて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kokuhoken-genmen/
+- https://reiclam.github.io/factory-1/kokuhoken-genmen/tool/
+- https://reiclam.github.io/factory-1/kokuhoken-genmen/guide1/
+- https://reiclam.github.io/factory-1/kokuhoken-genmen/guide2/
+- https://reiclam.github.io/factory-1/kokuhoken-genmen/plans/
+- https://reiclam.github.io/factory-1/kokuhoken-genmen/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

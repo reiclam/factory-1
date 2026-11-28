@@ -1,0 +1,16 @@
+# AI失業給付のチェック室
+
+> AI失業給付のチェック室は、退職した人や退職を考えている人のために、雇用保険の失業給付を受けられる条件と手続きの順番を案内する専門メディアです。離職理由で開始時期が変わることも含めて示し、手続きを急ぐべき場面を整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shitsugyo-kyufu/
+- https://reiclam.github.io/factory-1/shitsugyo-kyufu/tool/
+- https://reiclam.github.io/factory-1/shitsugyo-kyufu/guide1/
+- https://reiclam.github.io/factory-1/shitsugyo-kyufu/guide2/
+- https://reiclam.github.io/factory-1/shitsugyo-kyufu/plans/
+- https://reiclam.github.io/factory-1/shitsugyo-kyufu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI車内クリーニングの相談室
+
+> AI車内クリーニングの相談室は、車の室内クリーニングを頼む前に、範囲の組み合わせと総額を計算する専門メディアです。においや汚れの原因によって必要な作業は違います。全部入りのコースを勧めるのではなく、困りごとの原因から必要な作業だけを選び、家庭でできる範囲との線引きも示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-interior-clean/
+- https://reiclam.github.io/factory-1/car-interior-clean/tool/
+- https://reiclam.github.io/factory-1/car-interior-clean/guide1/
+- https://reiclam.github.io/factory-1/car-interior-clean/guide2/
+- https://reiclam.github.io/factory-1/car-interior-clean/plans/
+- https://reiclam.github.io/factory-1/car-interior-clean/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

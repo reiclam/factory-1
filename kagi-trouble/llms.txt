@@ -1,0 +1,16 @@
+# AI鍵トラブルの相談室
+
+> AI鍵トラブルの相談室は、鍵をなくした・閉め出したときに、出張費込みの総額を鍵の種類と作業内容から先に計算する専門メディアです。電話口で総額を言わない業者が多い分野だからこそ、頼む前に「開けるだけか、交換までするか」で総額がどう変わるかを示します。鍵が見つかる見込みがある場合は、交換せず開錠だけで済ませる結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kagi-trouble/
+- https://reiclam.github.io/factory-1/kagi-trouble/tool/
+- https://reiclam.github.io/factory-1/kagi-trouble/guide1/
+- https://reiclam.github.io/factory-1/kagi-trouble/guide2/
+- https://reiclam.github.io/factory-1/kagi-trouble/plans/
+- https://reiclam.github.io/factory-1/kagi-trouble/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

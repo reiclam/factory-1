@@ -1,0 +1,16 @@
+# AI床のきしみ相談室
+
+> AI床のきしみ相談室は、歩くときしむ・沈む感じがする床に悩む人のために、床下の調整で直る場合と床材の張り替えが要る場合の総額を分けて案内する専門メディアです。音だけで張り替えが必要とは限りません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/yuka-shuri/
+- https://reiclam.github.io/factory-1/yuka-shuri/tool/
+- https://reiclam.github.io/factory-1/yuka-shuri/guide1/
+- https://reiclam.github.io/factory-1/yuka-shuri/guide2/
+- https://reiclam.github.io/factory-1/yuka-shuri/plans/
+- https://reiclam.github.io/factory-1/yuka-shuri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

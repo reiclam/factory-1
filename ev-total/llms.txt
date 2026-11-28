@@ -1,0 +1,16 @@
+# AI電気自動車の総額相談室
+
+> AI電気自動車の総額相談室は、EVの購入を考え始めた人のために、車両と自宅充電設備を合わせた総額を計算する専門メディアです。補助金や電気代の話の前に、まず「全部でいくら払うのか」を確定させます。自宅に充電設備が作れない人や、走行距離が短い人には、EV以外の選択肢が合う場合があることも正直に伝えます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/ev-total/
+- https://reiclam.github.io/factory-1/ev-total/tool/
+- https://reiclam.github.io/factory-1/ev-total/guide1/
+- https://reiclam.github.io/factory-1/ev-total/guide2/
+- https://reiclam.github.io/factory-1/ev-total/plans/
+- https://reiclam.github.io/factory-1/ev-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

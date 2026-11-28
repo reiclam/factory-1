@@ -1,0 +1,16 @@
+# AIカーナビの相談室
+
+> AIカーナビの相談室は、カーナビの買い替えで「そもそも自分の車に付けられるのか」を先に判定する専門メディアです。最近の車は取付スペースの形が多様で、従来型のナビが付かない車も増えています。スペースと使い方から適合する形を絞り、スマホで十分な人にはその結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-navi/
+- https://reiclam.github.io/factory-1/car-navi/tool/
+- https://reiclam.github.io/factory-1/car-navi/guide1/
+- https://reiclam.github.io/factory-1/car-navi/guide2/
+- https://reiclam.github.io/factory-1/car-navi/plans/
+- https://reiclam.github.io/factory-1/car-navi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

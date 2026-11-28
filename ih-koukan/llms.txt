@@ -1,0 +1,16 @@
+# AI IHクッキングヒーターの相談室
+
+> AI IHクッキングヒーターの相談室は、ガスコンロの掃除のしにくさや火の管理の不安からIHへの切替えを考えている人のために、総額を設置方式と電気工事から整理する専門メディアです。IHは手持ちの鍋が使えない場合があり、その買い替えも総額に入ります。ガスに不満がない家庭では、無理に替える必要はありません。調理の習慣から正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/ih-koukan/
+- https://reiclam.github.io/factory-1/ih-koukan/tool/
+- https://reiclam.github.io/factory-1/ih-koukan/guide1/
+- https://reiclam.github.io/factory-1/ih-koukan/guide2/
+- https://reiclam.github.io/factory-1/ih-koukan/plans/
+- https://reiclam.github.io/factory-1/ih-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

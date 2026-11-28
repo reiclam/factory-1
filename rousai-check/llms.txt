@@ -1,0 +1,16 @@
+# AI労災の申請チェック室
+
+> AI労災の申請チェック室は、仕事中や通勤中にけがや病気をした人のために、労災保険の対象になるかの確認ポイントと、申請に必要な書類、手続きの進め方を整理する専門メディアです。会社の対応に困る場合の相談先も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/rousai-check/
+- https://reiclam.github.io/factory-1/rousai-check/tool/
+- https://reiclam.github.io/factory-1/rousai-check/guide1/
+- https://reiclam.github.io/factory-1/rousai-check/guide2/
+- https://reiclam.github.io/factory-1/rousai-check/plans/
+- https://reiclam.github.io/factory-1/rousai-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

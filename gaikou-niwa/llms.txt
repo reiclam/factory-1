@@ -1,0 +1,16 @@
+# AI外構・庭の相談室
+
+> AI外構・庭の相談室は、駐車場の土間やアプローチ、フェンスや雑草対策など外構全体の悩みを持つ人のために、工事の総額を優先順位から整理する専門メディアです。外構は項目が多く、全部を一度にやると総額が見えなくなります。困りごとの強さで順番を付け、段階的に進める計画も正直に案内します。新築時の外構で予算が足りなかった家庭にも役立つ内容です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/gaikou-niwa/
+- https://reiclam.github.io/factory-1/gaikou-niwa/tool/
+- https://reiclam.github.io/factory-1/gaikou-niwa/guide1/
+- https://reiclam.github.io/factory-1/gaikou-niwa/guide2/
+- https://reiclam.github.io/factory-1/gaikou-niwa/plans/
+- https://reiclam.github.io/factory-1/gaikou-niwa/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

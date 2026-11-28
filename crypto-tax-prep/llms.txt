@@ -1,0 +1,16 @@
+# AI仮想通貨の税金準備室
+
+> AI仮想通貨の税金準備室は、暗号資産を売買した人のために、税金の計算に必要になる取引記録の集め方と、計算サービスや専門家に頼む場合の費用の目安を整理する専門メディアです。税額そのものの個別判断はせず、記録をそろえる準備に絞って案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/crypto-tax-prep/
+- https://reiclam.github.io/factory-1/crypto-tax-prep/tool/
+- https://reiclam.github.io/factory-1/crypto-tax-prep/guide1/
+- https://reiclam.github.io/factory-1/crypto-tax-prep/guide2/
+- https://reiclam.github.io/factory-1/crypto-tax-prep/plans/
+- https://reiclam.github.io/factory-1/crypto-tax-prep/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI給湯器の相談室
+
+> AI給湯器の相談室は、お湯の出が悪くなった・エラー表示が出たという人のために、給湯器とエコキュートの交換総額を号数と設置条件から計算する専門メディアです。壊れてからでは比べる時間がありません。ガスか電気か、追い焚きが要るかで総額は大きく変わります。今の機器を修理して使える場合は、まだ替えなくていいと正直にお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kyutoki-koukan/
+- https://reiclam.github.io/factory-1/kyutoki-koukan/tool/
+- https://reiclam.github.io/factory-1/kyutoki-koukan/guide1/
+- https://reiclam.github.io/factory-1/kyutoki-koukan/guide2/
+- https://reiclam.github.io/factory-1/kyutoki-koukan/plans/
+- https://reiclam.github.io/factory-1/kyutoki-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

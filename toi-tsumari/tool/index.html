@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雨樋修理の総額計算｜AI雨樋の相談室</title><meta name="description" content="清掃で済むか、部品の交換かで総額が変わります。作業する階数と範囲を選んでください。"><link rel="canonical" href="https://reiclam.github.io/factory-1/toi-tsumari/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI雨樋の相談室"><meta property="og:title" content="雨樋修理の総額計算｜AI雨樋の相談室"><meta property="og:description" content="清掃で済むか、部品の交換かで総額が変わります。作業する階数と範囲を選んでください。"><meta property="og:url" content="https://reiclam.github.io/factory-1/toi-tsumari/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI雨樋の相談室", "url": "https://reiclam.github.io/factory-1/toi-tsumari/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'toi-tsumari'});
+function helped(a,e){try{var p={site:'toi-tsumari',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'toi-tsumari'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI雨樋の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">溢れのパターン</a><a href="../guide2/index.html">見積もりの確認点</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>雨樋修理の総額計算</h1>
+<p>清掃で済むか、部品の交換かで総額が変わります。作業する階数と範囲を選んでください。</p>
+<div class="answer"><div>まず答え（1階範囲の清掃の場合）</div><div class="big" id="total">総額の目安 15,000円</div><div id="detail">点検・出張費 3,000円 ＋ 雨樋の清掃（1階範囲） 12,000円</div><div id="snote" style="margin-top:8px">軒樋に落ち葉が溜まって溢れる場合です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="base,clean1" data-note="軒樋に落ち葉が溜まって溢れる場合です。">1階範囲の清掃</button><button class="scn" data-tags="base,clean2" data-note="2階の軒樋まで清掃する構成です。">2階範囲の清掃</button><button class="scn" data-tags="base,shu" data-note="継ぎ目から漏れる・外れている場合です。">集水器・竪樋の交換</button><button class="scn" data-tags="base,part,clean1" data-note="割れた部分を替え、全体も清掃する構成です。">部分交換＋清掃</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>点検・出張費</td><td>3,000円</td><td>市内・日中の目安</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>雨樋の清掃（1階範囲）</td><td>12,000円</td><td>落ち葉や土砂の除去</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>雨樋の清掃（2階範囲）</td><td>20,000円</td><td>はしご作業が届く範囲</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>集水器・竪樋の交換</td><td>15,000円</td><td>水が集まる部品まわりの交換</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>雨樋の部分交換</td><td>25,000円</td><td>割れや変形した部分の交換</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "点検・出張費", "price": 3000, "tags": ["base"]}, {"name": "雨樋の清掃（1階範囲）", "price": 12000, "tags": ["clean1"]}, {"name": "雨樋の清掃（2階範囲）", "price": 20000, "tags": ["clean2"]}, {"name": "集水器・竪樋の交換", "price": 15000, "tags": ["shu"]}, {"name": "雨樋の部分交換", "price": 25000, "tags": ["part"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI雨樋の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

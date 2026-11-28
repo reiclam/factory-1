@@ -1,0 +1,16 @@
+# AIドア建付けの相談室
+
+> AIドア建付けの相談室は、ドアが擦る・閉まらない・バタンと閉まるといった建付けの不具合について、調整で直る範囲と部品交換の範囲を分け、総額の目安を計算する専門メディアです。建付けの不具合は小さな調整で直ることが多い一方、クローザーやラッチの劣化は交換が必要です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/doa-tatetsuke/
+- https://reiclam.github.io/factory-1/doa-tatetsuke/tool/
+- https://reiclam.github.io/factory-1/doa-tatetsuke/guide1/
+- https://reiclam.github.io/factory-1/doa-tatetsuke/guide2/
+- https://reiclam.github.io/factory-1/doa-tatetsuke/plans/
+- https://reiclam.github.io/factory-1/doa-tatetsuke/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

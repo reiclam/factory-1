@@ -1,0 +1,16 @@
+# AIシーリングファンの相談室
+
+> AIシーリングファンの相談室は、部屋の空気のよどみや冷暖房の効きに悩む人のために、天井の条件から設置の可否と総額を示す専門メディアです。天井が低い部屋や補強できない天井には、無理に勧めません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/ceiling-fan/
+- https://reiclam.github.io/factory-1/ceiling-fan/tool/
+- https://reiclam.github.io/factory-1/ceiling-fan/guide1/
+- https://reiclam.github.io/factory-1/ceiling-fan/guide2/
+- https://reiclam.github.io/factory-1/ceiling-fan/plans/
+- https://reiclam.github.io/factory-1/ceiling-fan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

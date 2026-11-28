@@ -1,0 +1,16 @@
+# AI養育費の計算室
+
+> AI養育費の計算室は、子どもの養育費の目安を知りたい人のために、裁判所の算定表の考え方と、父母の収入と子どもの年齢から目安を読む手順、取り決めにかかる費用を整理する専門メディアです。個別の金額の確定はせず、話し合いの土台作りに絞ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/youikuhi-calc/
+- https://reiclam.github.io/factory-1/youikuhi-calc/tool/
+- https://reiclam.github.io/factory-1/youikuhi-calc/guide1/
+- https://reiclam.github.io/factory-1/youikuhi-calc/guide2/
+- https://reiclam.github.io/factory-1/youikuhi-calc/plans/
+- https://reiclam.github.io/factory-1/youikuhi-calc/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

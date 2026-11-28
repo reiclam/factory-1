@@ -1,0 +1,16 @@
+# AI修理か買い替えかの相談室
+
+> AI修理か買い替えかの相談室は、故障の見積もりを前に「直して乗り続けるか、買い替えるか」で迷う人のための専門メディアです。判定は見積もり金額だけでなく、車の年式・走行距離・他の不具合の有無を合わせて行います。修理が割に合わない場合は、買い替えを急がず中古も含めて検討する道筋も示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-repair-or-buy/
+- https://reiclam.github.io/factory-1/car-repair-or-buy/tool/
+- https://reiclam.github.io/factory-1/car-repair-or-buy/guide1/
+- https://reiclam.github.io/factory-1/car-repair-or-buy/guide2/
+- https://reiclam.github.io/factory-1/car-repair-or-buy/plans/
+- https://reiclam.github.io/factory-1/car-repair-or-buy/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

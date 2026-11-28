@@ -1,0 +1,16 @@
+# AI軽自動車の総額相談室
+
+> AI軽自動車の総額相談室は、軽自動車を買う前に「結局いくら払うのか」を計算する専門メディアです。広告に出る本体価格と、実際に支払う総額は違います。グレードと装備の組み合わせごとに総額を示し、今の車がまだ使える人には「まだ買わなくていい」という結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kei-total/
+- https://reiclam.github.io/factory-1/kei-total/tool/
+- https://reiclam.github.io/factory-1/kei-total/guide1/
+- https://reiclam.github.io/factory-1/kei-total/guide2/
+- https://reiclam.github.io/factory-1/kei-total/plans/
+- https://reiclam.github.io/factory-1/kei-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

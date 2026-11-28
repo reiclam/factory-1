@@ -1,0 +1,16 @@
+# AIオイル交換の相談室
+
+> AIオイル交換の相談室は、エンジンオイル交換の「間隔」と「年間の総額」を計算する専門メディアです。1回あたりの料金だけでなく、年に何回・どこで交換するかで総額は大きく変わります。走行環境によっては交換間隔を伸ばせる場合もあり、過剰な交換を減らす判断も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/oil-change/
+- https://reiclam.github.io/factory-1/oil-change/tool/
+- https://reiclam.github.io/factory-1/oil-change/guide1/
+- https://reiclam.github.io/factory-1/oil-change/guide2/
+- https://reiclam.github.io/factory-1/oil-change/plans/
+- https://reiclam.github.io/factory-1/oil-change/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

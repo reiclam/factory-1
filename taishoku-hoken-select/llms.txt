@@ -1,0 +1,16 @@
+# AI退職後の健康保険の選択室
+
+> AI退職後の健康保険の選択室は、会社を退職する人のために、健康保険の任意継続と国民健康保険のどちらを選ぶか、保険料の目安と手続きの期限を比べて整理する専門メディアです。退職後すぐの無保険期間を作らないことを最優先に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/tool/
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/guide1/
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/guide2/
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/plans/
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

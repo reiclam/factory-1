@@ -1,0 +1,16 @@
+# AIインボイス登録の判定室
+
+> AIインボイス登録の判定室は、免税事業者の個人事業主や小規模事業者のために、インボイス発行事業者の登録が必要かどうかを、取引先の条件から案内する専門メディアです。登録すると消費税の負担が生じることも含めて示し、登録しなくてよい場合の結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/invoice-hantei/
+- https://reiclam.github.io/factory-1/invoice-hantei/tool/
+- https://reiclam.github.io/factory-1/invoice-hantei/guide1/
+- https://reiclam.github.io/factory-1/invoice-hantei/guide2/
+- https://reiclam.github.io/factory-1/invoice-hantei/plans/
+- https://reiclam.github.io/factory-1/invoice-hantei/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

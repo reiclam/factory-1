@@ -1,0 +1,16 @@
+# AI給湯器の故障サイン相談室
+
+> AI給湯器の故障サイン相談室は、お湯が出ない・温度が安定しない・エラーが出るといった症状から、様子見でいいのか、修理か、交換の検討か、方向を先に判定する専門メディアです。給湯器は壊れてからだと選ぶ余裕がなく、言われるまま交換しがちです。使えるうちに症状を整理しておくことが、このサイトの役割です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kyutoki-kosho/
+- https://reiclam.github.io/factory-1/kyutoki-kosho/tool/
+- https://reiclam.github.io/factory-1/kyutoki-kosho/guide1/
+- https://reiclam.github.io/factory-1/kyutoki-kosho/guide2/
+- https://reiclam.github.io/factory-1/kyutoki-kosho/plans/
+- https://reiclam.github.io/factory-1/kyutoki-kosho/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

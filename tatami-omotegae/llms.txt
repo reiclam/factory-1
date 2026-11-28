@@ -1,0 +1,16 @@
+# AI畳の相談室
+
+> AI畳の相談室は、畳のささくれや色あせ、へこみから畳の手入れを考えている人のために、裏返し・表替え・新調の総額を畳の状態と枚数から整理する専門メディアです。畳は表面のござだけを替える表替えで見違えることが多く、畳床まで替える新調は必要な場合が限られます。今の畳がどの段階かを正直に見分ける案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/tatami-omotegae/
+- https://reiclam.github.io/factory-1/tatami-omotegae/tool/
+- https://reiclam.github.io/factory-1/tatami-omotegae/guide1/
+- https://reiclam.github.io/factory-1/tatami-omotegae/guide2/
+- https://reiclam.github.io/factory-1/tatami-omotegae/plans/
+- https://reiclam.github.io/factory-1/tatami-omotegae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

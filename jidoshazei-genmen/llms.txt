@@ -1,0 +1,16 @@
+# AI自動車税の減免室
+
+> AI自動車税の減免室は、車を持つ人のために、自動車税の減免や軽減の条件を案内する専門メディアです。自動車保険とは別の、税金だけの話に絞ります。排気量で決まる通常の税額の仕組みと、減免が使える条件を分けて整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/jidoshazei-genmen/
+- https://reiclam.github.io/factory-1/jidoshazei-genmen/tool/
+- https://reiclam.github.io/factory-1/jidoshazei-genmen/guide1/
+- https://reiclam.github.io/factory-1/jidoshazei-genmen/guide2/
+- https://reiclam.github.io/factory-1/jidoshazei-genmen/plans/
+- https://reiclam.github.io/factory-1/jidoshazei-genmen/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

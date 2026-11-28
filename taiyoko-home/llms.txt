@@ -1,0 +1,16 @@
+# AI太陽光発電の相談室
+
+> AI太陽光発電の相談室は、自宅の屋根に太陽光パネルを載せるか迷っている人のために、設置総額と自家消費の考え方を屋根の向きと電気の使い方から整理する専門メディアです。売電の数字だけでは判断できません。昼間に電気を使う量が少ない家では、載せない方が合う場合もあります。その場合はまだ載せなくていいと正直にお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/taiyoko-home/
+- https://reiclam.github.io/factory-1/taiyoko-home/tool/
+- https://reiclam.github.io/factory-1/taiyoko-home/guide1/
+- https://reiclam.github.io/factory-1/taiyoko-home/guide2/
+- https://reiclam.github.io/factory-1/taiyoko-home/plans/
+- https://reiclam.github.io/factory-1/taiyoko-home/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

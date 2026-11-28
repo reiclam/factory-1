@@ -1,0 +1,16 @@
+# AI食洗機の相談室
+
+> AI食洗機の相談室は、毎日の食器洗いの負担を減らしたい人のために、食洗機の後付け総額を据え置きとビルトインの違いから整理する専門メディアです。据え置きは工事が小さい反面、置き場所と水栓の分岐が条件になります。家族が少なく手洗いで足りる場合は、買わなくていい場合もあります。食器の量とキッチンの広さから正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shokusenki-atoduke/
+- https://reiclam.github.io/factory-1/shokusenki-atoduke/tool/
+- https://reiclam.github.io/factory-1/shokusenki-atoduke/guide1/
+- https://reiclam.github.io/factory-1/shokusenki-atoduke/guide2/
+- https://reiclam.github.io/factory-1/shokusenki-atoduke/plans/
+- https://reiclam.github.io/factory-1/shokusenki-atoduke/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

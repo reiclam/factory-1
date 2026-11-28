@@ -1,0 +1,16 @@
+# AI国民年金の備え室
+
+> AI国民年金の備え室は、学生納付特例や免除を受けたことがある人のために、国民年金の追納や付加年金の仕組みと金額の目安を案内する専門メディアです。追納には期限があることも含めて示し、今の家計では追納しなくてよい場合の結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/nenkin-tsuinou/
+- https://reiclam.github.io/factory-1/nenkin-tsuinou/tool/
+- https://reiclam.github.io/factory-1/nenkin-tsuinou/guide1/
+- https://reiclam.github.io/factory-1/nenkin-tsuinou/guide2/
+- https://reiclam.github.io/factory-1/nenkin-tsuinou/plans/
+- https://reiclam.github.io/factory-1/nenkin-tsuinou/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

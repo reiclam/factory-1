@@ -1,0 +1,16 @@
+# AI換気扇交換の相談室
+
+> AI換気扇交換の相談室は、浴室やトイレの換気扇の音が大きくなった人のために、掃除や部品で落ち着く場合と、本体交換の総額を分けて案内する専門メディアです。うるさい換気扇の多くは寿命とは限りません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kankisen-koukan/
+- https://reiclam.github.io/factory-1/kankisen-koukan/tool/
+- https://reiclam.github.io/factory-1/kankisen-koukan/guide1/
+- https://reiclam.github.io/factory-1/kankisen-koukan/guide2/
+- https://reiclam.github.io/factory-1/kankisen-koukan/plans/
+- https://reiclam.github.io/factory-1/kankisen-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

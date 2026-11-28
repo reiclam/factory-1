@@ -1,0 +1,16 @@
+# AIエアコン工事の相談室
+
+> AIエアコン工事の相談室は、エアコン本体の価格は比べられても、設置工事費の内訳が分からず困っている人のために、標準工事と追加工事の境目を設置条件から整理する専門メディアです。配管の長さ、室外機の置き場所、専用回路の有無で追加工事が発生します。引っ越しに伴う移設では、新品購入と比べてどちらが得かの判断も案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/aircon-koujihi/
+- https://reiclam.github.io/factory-1/aircon-koujihi/tool/
+- https://reiclam.github.io/factory-1/aircon-koujihi/guide1/
+- https://reiclam.github.io/factory-1/aircon-koujihi/guide2/
+- https://reiclam.github.io/factory-1/aircon-koujihi/plans/
+- https://reiclam.github.io/factory-1/aircon-koujihi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

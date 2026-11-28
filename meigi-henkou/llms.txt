@@ -1,0 +1,16 @@
+# AI名義変更の相談室
+
+> AI名義変更の相談室は、車の名義変更（移転登録）について、事情ごとに必要な書類と費用を判定する専門メディアです。家族間の譲渡、他人からの購入、相続、結婚による氏名変更では、そろえる書類が異なります。車庫証明の要否も含め、自分でできるか代行すべきかを切り分けます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/meigi-henkou/
+- https://reiclam.github.io/factory-1/meigi-henkou/tool/
+- https://reiclam.github.io/factory-1/meigi-henkou/guide1/
+- https://reiclam.github.io/factory-1/meigi-henkou/guide2/
+- https://reiclam.github.io/factory-1/meigi-henkou/plans/
+- https://reiclam.github.io/factory-1/meigi-henkou/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

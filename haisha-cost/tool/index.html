@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>廃車費用の総額計算｜AI廃車の相談室</title><meta name="description" content="進め方を選ぶと、総額の目安が切り替わります。買取になる場合は費用が発生しないこともあります。"><link rel="canonical" href="https://reiclam.github.io/factory-1/haisha-cost/tool/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="AI廃車の相談室"><meta property="og:title" content="廃車費用の総額計算｜AI廃車の相談室"><meta property="og:description" content="進め方を選ぶと、総額の目安が切り替わります。買取になる場合は費用が発生しないこともあります。"><meta property="og:url" content="https://reiclam.github.io/factory-1/haisha-cost/tool/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AI廃車の相談室", "url": "https://reiclam.github.io/factory-1/haisha-cost/", "publisher": {"@type": "Organization", "name": "レイクラム合同会社", "url": "https://www.reiclam.com/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWZRF7FVN4"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-WWZRF7FVN4',{anonymize_ip:true,site_id:'haisha-cost'});
+function helped(a,e){try{var p={site:'haisha-cost',action_type:a};for(var k in e)p[k]=e[k];gtag('event','helped_action',p);var q={site:'haisha-cost'};for(var k2 in e)q[k2]=e[k2];gtag('event',a,q);}catch(x){}}</script>
+<link rel="stylesheet" href="../style.css"></head><body>
+<header><a class="logo" href="../index.html">AI廃車の相談室</a><nav><a href="../tool/index.html">道具</a><a href="../guide1/index.html">手続きの流れ</a><a href="../guide2/index.html">買取の可能性</a><a href="../plans/index.html">予算・条件別</a><a href="../about/index.html">運営者</a></nav></header><main>
+<h1>廃車費用の総額計算</h1>
+<p>進め方を選ぶと、総額の目安が切り替わります。買取になる場合は費用が発生しないこともあります。</p>
+<div class="answer"><div>まず答え（自分で手続きの場合）</div><div class="big" id="total">総額の目安 1,100円</div><div id="detail">手続きの実費（印紙・書類） 1,100円</div><div id="snote" style="margin-top:8px">実費だけの最小の総額です。車両の移動は自分で手配する前提です。</div></div>
+<p>条件に近いボタンを押すと、その条件での総額に切り替わります。入力は不要です。</p>
+<div id="scns"><button class="scn" data-tags="self" data-note="実費だけの最小の総額です。車両の移動は自分で手配する前提です。">自分で手続き</button><button class="scn" data-tags="agency" data-note="手続きと運搬をまとめて任せる場合の総額です。">業者に代行を依頼</button><button class="scn" data-tags="old" data-note="運搬と代行に、リサイクル料金の不足分まで含む総額です。">古い車・不動車を任せる</button></div>
+<h2>内訳の単価（目安）</h2>
+<table><tr><th>項目</th><th>目安価格</th><th>補足</th><th>出典・確認日</th></tr><tr><td>手続きの実費（印紙・書類）</td><td>1,100円</td><td>自分で登録手続きをする場合の実費</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>廃車手続きの代行手数料</td><td>15,000円</td><td>抹消登録の代行を頼む場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>車両の引き取り・運搬費</td><td>9,800円</td><td>自走できない車の運搬</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>書類取得の代行費用</td><td>5,500円</td><td>必要書類の取得をまとめて頼む場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr><tr><td>リサイクル料金の不足分</td><td>6,500円</td><td>未払い分や後付け装備分がある場合</td><td class="src">相場の目安（出典なし・要確認）</td></tr></table>
+<p class="src">価格は変動します。表示価格は相場の目安で、出典を示せない項目はその旨を明記しています。購入前に公式情報でご確認ください。</p>
+<script>var ITEMS=[{"name": "手続きの実費（印紙・書類）", "price": 1100, "tags": ["self"]}, {"name": "廃車手続きの代行手数料", "price": 15000, "tags": ["agency", "old"]}, {"name": "車両の引き取り・運搬費", "price": 9800, "tags": ["agency", "old"]}, {"name": "書類取得の代行費用", "price": 5500, "tags": ["agency"]}, {"name": "リサイクル料金の不足分", "price": 6500, "tags": ["old"]}];
+function apply(tags,note){var sel=ITEMS.filter(function(i){return i.tags.some(function(t){return tags.indexOf(t)>=0})});
+var total=sel.reduce(function(s,i){return s+i.price},0);
+document.getElementById('total').textContent='総額の目安 '+total.toLocaleString()+'円';
+document.getElementById('detail').innerHTML=sel.map(function(i){return esc(i.name)+' '+i.price.toLocaleString()+'円'}).join(' ＋ ')||'該当項目なし';
+document.getElementById('snote').textContent=note||'';
+helped('calc_completed',{scenario:tags.join('+')});}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+var btns=document.querySelectorAll('#scns .scn');
+btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');apply(b.dataset.tags.split(','),b.dataset.note);});});
+if(btns.length){btns[0].classList.add('on');apply(btns[0].dataset.tags.split(','),btns[0].dataset.note);}</script></main><footer><p><strong>AI廃車の相談室</strong>は、レイクラム合同会社が運営する専門メディアです。本サイトにはアフィリエイト広告（PR）が含まれます。価格・条件は相場の目安です。出典を示せる数値には出典を併記し、示せない数値は「相場の目安（出典なし・要確認）」と明記しています。最新の条件は公式情報でご確認ください。</p><p><a href="../about/index.html">運営者・選定基準</a></p><p>個人情報は最小限しか持ちません。道具ページの計算・判定はブラウザ内処理のみで、名前・メールアドレス・住所を取得しません。</p></footer></body></html>

@@ -1,0 +1,16 @@
+# AIフローリング補修の相談室
+
+> AIフローリング補修の相談室は、フローリングの傷やへこみについて、補修材で直せる範囲か、板の張替えが要るかを先に分け、総額の目安を計算する専門メディアです。賃貸の退去時の原状回復でもめることが多い分野でもあるため、負担の考え方も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/flooring-kizu/
+- https://reiclam.github.io/factory-1/flooring-kizu/tool/
+- https://reiclam.github.io/factory-1/flooring-kizu/guide1/
+- https://reiclam.github.io/factory-1/flooring-kizu/guide2/
+- https://reiclam.github.io/factory-1/flooring-kizu/plans/
+- https://reiclam.github.io/factory-1/flooring-kizu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

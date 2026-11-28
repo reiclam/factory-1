@@ -1,0 +1,16 @@
+# AI蓄電池の相談室
+
+> AI蓄電池の相談室は、停電への備えや太陽光の余った電気の活用で蓄電池を考えている人のために、容量と設置総額の目安を守りたい家電から整理する専門メディアです。容量は大きいほど安心という単純な話ではありません。冷蔵庫と照明だけ守れれば十分な家庭も多く、その場合は小さい容量で十分です。目的に合わない大きな容量は勧めません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/chikudenchi-home/
+- https://reiclam.github.io/factory-1/chikudenchi-home/tool/
+- https://reiclam.github.io/factory-1/chikudenchi-home/guide1/
+- https://reiclam.github.io/factory-1/chikudenchi-home/guide2/
+- https://reiclam.github.io/factory-1/chikudenchi-home/plans/
+- https://reiclam.github.io/factory-1/chikudenchi-home/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

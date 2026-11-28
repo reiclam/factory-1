@@ -1,0 +1,16 @@
+# AI窓断熱の相談室
+
+> AI窓断熱の相談室は、冬の窓際の寒さと結露、夏の暑さに悩む人のために、内窓の設置とガラス交換の総額を窓の数と大きさから整理する専門メディアです。窓そのものを交換しなくても、内側にもう一枚窓を足す方法で改善できる場合があります。反対に、結露の原因が換気不足の場合は窓工事だけでは解決しません。その見分けも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/mado-dannetsu/
+- https://reiclam.github.io/factory-1/mado-dannetsu/tool/
+- https://reiclam.github.io/factory-1/mado-dannetsu/guide1/
+- https://reiclam.github.io/factory-1/mado-dannetsu/guide2/
+- https://reiclam.github.io/factory-1/mado-dannetsu/plans/
+- https://reiclam.github.io/factory-1/mado-dannetsu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

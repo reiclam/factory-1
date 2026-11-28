@@ -1,0 +1,16 @@
+# AIフェンス設置の相談室
+
+> AIフェンス設置の相談室は、隣家や道路からの視線が気になる人のために、フェンスの長さ・高さ・素材ごとの総額を示す専門メディアです。目隠しが要らない面まで囲う提案はせず、視線の入る方向から範囲を決める方法を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/fence-setchi/
+- https://reiclam.github.io/factory-1/fence-setchi/tool/
+- https://reiclam.github.io/factory-1/fence-setchi/guide1/
+- https://reiclam.github.io/factory-1/fence-setchi/guide2/
+- https://reiclam.github.io/factory-1/fence-setchi/plans/
+- https://reiclam.github.io/factory-1/fence-setchi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

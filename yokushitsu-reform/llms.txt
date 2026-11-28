@@ -1,0 +1,16 @@
+# AI浴室リフォームの相談室
+
+> AI浴室リフォームの相談室は、浴槽の冷えや掃除のしにくさ、カビの悩みから浴室リフォームを考えている人のために、工事の総額を浴室の形式と広さから整理する専門メディアです。在来浴室からユニットバスへの交換は解体と配管の費用が大きく、見積もりの差が出やすい工事です。浴槽の交換だけで済む場合もあり、その場合は全面工事を急がなくていいとお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/yokushitsu-reform/
+- https://reiclam.github.io/factory-1/yokushitsu-reform/tool/
+- https://reiclam.github.io/factory-1/yokushitsu-reform/guide1/
+- https://reiclam.github.io/factory-1/yokushitsu-reform/guide2/
+- https://reiclam.github.io/factory-1/yokushitsu-reform/plans/
+- https://reiclam.github.io/factory-1/yokushitsu-reform/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

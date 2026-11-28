@@ -1,0 +1,16 @@
+# AIペット保険の判定室
+
+> AIペット保険の判定室は、犬や猫の保険を勧められて迷っている人のために、保険料の総額と積立で備える方法を比べて案内する専門メディアです。年齢が上がると保険料も上がること、対象外の治療があることも含めて示し、入らなくてよい場合の結論も出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/pet-hoken/
+- https://reiclam.github.io/factory-1/pet-hoken/tool/
+- https://reiclam.github.io/factory-1/pet-hoken/guide1/
+- https://reiclam.github.io/factory-1/pet-hoken/guide2/
+- https://reiclam.github.io/factory-1/pet-hoken/plans/
+- https://reiclam.github.io/factory-1/pet-hoken/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

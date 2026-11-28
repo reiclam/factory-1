@@ -1,0 +1,16 @@
+# AI青色申告の届出室
+
+> AI青色申告の届出室は、個人事業を始めた人のために、青色申告の承認申請書の提出期限と帳簿の準備を案内する専門メディアです。確定申告の進め方ではなく、その前段の届出に絞った内容です。期限を過ぎるとその年は使えないため、早めの確認を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/aoshiro-todokede/
+- https://reiclam.github.io/factory-1/aoshiro-todokede/tool/
+- https://reiclam.github.io/factory-1/aoshiro-todokede/guide1/
+- https://reiclam.github.io/factory-1/aoshiro-todokede/guide2/
+- https://reiclam.github.io/factory-1/aoshiro-todokede/plans/
+- https://reiclam.github.io/factory-1/aoshiro-todokede/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

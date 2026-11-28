@@ -1,0 +1,16 @@
+# AI建具修理の相談室
+
+> AI建具修理の相談室は、引き戸の動きの悪さや、ふすま・障子の破れについて、自分でできる範囲と業者に頼む場合の総額の目安を示す専門メディアです。建具の不具合は、戸車の交換のような小さな修理で直ることが多い一方、張替えは枚数で総額が変わります。作業を分けて比べられます。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/tategu-shuri/
+- https://reiclam.github.io/factory-1/tategu-shuri/tool/
+- https://reiclam.github.io/factory-1/tategu-shuri/guide1/
+- https://reiclam.github.io/factory-1/tategu-shuri/guide2/
+- https://reiclam.github.io/factory-1/tategu-shuri/plans/
+- https://reiclam.github.io/factory-1/tategu-shuri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

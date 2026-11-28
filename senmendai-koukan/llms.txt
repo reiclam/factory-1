@@ -1,0 +1,16 @@
+# AI洗面台の相談室
+
+> AI洗面台の相談室は、洗面ボウルのひびや水栓の水漏れ、収納の足りなさから洗面台交換を考えている人のために、総額を幅と排水の位置から整理する専門メディアです。洗面台は間口の幅が決まっており、今より広い物は入らないことがあります。水栓だけの交換で済む悩みも多く、その場合は台ごとの交換を急がなくていいとお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/senmendai-koukan/
+- https://reiclam.github.io/factory-1/senmendai-koukan/tool/
+- https://reiclam.github.io/factory-1/senmendai-koukan/guide1/
+- https://reiclam.github.io/factory-1/senmendai-koukan/guide2/
+- https://reiclam.github.io/factory-1/senmendai-koukan/plans/
+- https://reiclam.github.io/factory-1/senmendai-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI奨学金の返済相談室
+
+> AI奨学金の返済相談室は、奨学金を返済中の人のために、返済計画の見直し方を案内する専門メディアです。繰り上げ返済がよいとは限らず、負担が重いときの減額や猶予の制度も含めて、無理のない計画を正直に整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shogakukin-hensai/
+- https://reiclam.github.io/factory-1/shogakukin-hensai/tool/
+- https://reiclam.github.io/factory-1/shogakukin-hensai/guide1/
+- https://reiclam.github.io/factory-1/shogakukin-hensai/guide2/
+- https://reiclam.github.io/factory-1/shogakukin-hensai/plans/
+- https://reiclam.github.io/factory-1/shogakukin-hensai/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

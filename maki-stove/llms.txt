@@ -1,0 +1,16 @@
+# AI薪ストーブの相談室
+
+> AI薪ストーブの相談室は、薪ストーブや暖炉に憧れる人のために、本体だけでなく煙突・防火・設置工事まで含めた総額を示す専門メディアです。薪の確保や近所への煙の配慮が難しい家には、設置を見送る結論も含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/maki-stove/
+- https://reiclam.github.io/factory-1/maki-stove/tool/
+- https://reiclam.github.io/factory-1/maki-stove/guide1/
+- https://reiclam.github.io/factory-1/maki-stove/guide2/
+- https://reiclam.github.io/factory-1/maki-stove/plans/
+- https://reiclam.github.io/factory-1/maki-stove/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

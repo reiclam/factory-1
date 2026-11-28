@@ -1,0 +1,16 @@
+# AI贈与税の基礎相談室
+
+> AI贈与税の基礎相談室は、親からの援助や生前贈与を受けた人のために、贈与税の基礎控除の仕組みと申告の目安を案内する専門メディアです。特例の対象になる場合も含めて整理し、個別の判断は税務署や税理士へ案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/zouyozei-check/
+- https://reiclam.github.io/factory-1/zouyozei-check/tool/
+- https://reiclam.github.io/factory-1/zouyozei-check/guide1/
+- https://reiclam.github.io/factory-1/zouyozei-check/guide2/
+- https://reiclam.github.io/factory-1/zouyozei-check/plans/
+- https://reiclam.github.io/factory-1/zouyozei-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

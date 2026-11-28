@@ -1,0 +1,16 @@
+# AI蜂の巣駆除の相談室
+
+> AI蜂の巣駆除の相談室は、家のまわりに蜂の巣ができたときに、種類と場所から「様子見でいい範囲」と「業者に任せる範囲」を分け、駆除料金の目安を示す専門メディアです。蜂は種類によって危険性がまったく違い、スズメバチに市販のスプレーで挑むような判断ミスを防ぐことが目的です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/hachi-kujo/
+- https://reiclam.github.io/factory-1/hachi-kujo/tool/
+- https://reiclam.github.io/factory-1/hachi-kujo/guide1/
+- https://reiclam.github.io/factory-1/hachi-kujo/guide2/
+- https://reiclam.github.io/factory-1/hachi-kujo/plans/
+- https://reiclam.github.io/factory-1/hachi-kujo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

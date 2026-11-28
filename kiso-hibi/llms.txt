@@ -1,0 +1,16 @@
+# AI基礎ひび割れの相談室
+
+> AI基礎ひび割れの相談室は、家の基礎にひび割れを見つけて不安な人のために、表面だけのひびと詳しく調べるべきひびを分け、補修の総額を示す専門メディアです。全てのひびが危険とは限りませんが、見分けには幅と形の記録が要ります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kiso-hibi/
+- https://reiclam.github.io/factory-1/kiso-hibi/tool/
+- https://reiclam.github.io/factory-1/kiso-hibi/guide1/
+- https://reiclam.github.io/factory-1/kiso-hibi/guide2/
+- https://reiclam.github.io/factory-1/kiso-hibi/plans/
+- https://reiclam.github.io/factory-1/kiso-hibi/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

@@ -1,0 +1,16 @@
+# AI自転車保険の判定室
+
+> AI自転車保険の判定室は、通勤や通学で自転車を使う人のために、自転車保険の加入義務と個人賠償の備え方を案内する専門メディアです。自動車保険や火災保険の特約で既に備えている人も多く、重ねて入らなくてよい場合も正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/jitensha-hoken/
+- https://reiclam.github.io/factory-1/jitensha-hoken/tool/
+- https://reiclam.github.io/factory-1/jitensha-hoken/guide1/
+- https://reiclam.github.io/factory-1/jitensha-hoken/guide2/
+- https://reiclam.github.io/factory-1/jitensha-hoken/plans/
+- https://reiclam.github.io/factory-1/jitensha-hoken/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

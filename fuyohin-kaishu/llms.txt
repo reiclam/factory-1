@@ -1,0 +1,16 @@
+# AI不用品回収の相談室
+
+> AI不用品回収の相談室は、不用品の処分について、回収業者の料金の目安と、自治体の粗大ごみに出した方が安いケースを分けて示す専門メディアです。不用品回収は料金の不透明さと無許可業者への不安が多い分野です。「全部を業者に頼まなくていい」ケースも含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/fuyohin-kaishu/
+- https://reiclam.github.io/factory-1/fuyohin-kaishu/tool/
+- https://reiclam.github.io/factory-1/fuyohin-kaishu/guide1/
+- https://reiclam.github.io/factory-1/fuyohin-kaishu/guide2/
+- https://reiclam.github.io/factory-1/fuyohin-kaishu/plans/
+- https://reiclam.github.io/factory-1/fuyohin-kaishu/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

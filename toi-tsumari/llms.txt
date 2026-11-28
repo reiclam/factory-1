@@ -1,0 +1,16 @@
+# AI雨樋の相談室
+
+> AI雨樋の相談室は、雨の日に雨樋から水が溢れる・漏れるトラブルについて、清掃で済むのか部品の交換が要るのかを分け、総額の目安を計算する専門メディアです。雨樋の不具合は外壁や基礎に水を回す原因にもなるため、放置のリスクと修理の範囲を合わせて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/toi-tsumari/
+- https://reiclam.github.io/factory-1/toi-tsumari/tool/
+- https://reiclam.github.io/factory-1/toi-tsumari/guide1/
+- https://reiclam.github.io/factory-1/toi-tsumari/guide2/
+- https://reiclam.github.io/factory-1/toi-tsumari/plans/
+- https://reiclam.github.io/factory-1/toi-tsumari/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

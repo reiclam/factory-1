@@ -1,0 +1,16 @@
+# AIトイレリフォームの相談室
+
+> AIトイレリフォームの相談室は、水の流れの悪さや温水洗浄便座の故障、掃除のしにくさからトイレ交換を考えている人のために、工事の総額を便器のタイプと内装の範囲から整理する専門メディアです。便器の価格差より、内装をどこまで直すかと配管の状態で総額が変わります。温水洗浄便座だけの交換で済む場合も多く、その場合は便器ごとの交換を急がなくていいとお伝えします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/toilet-reform/
+- https://reiclam.github.io/factory-1/toilet-reform/tool/
+- https://reiclam.github.io/factory-1/toilet-reform/guide1/
+- https://reiclam.github.io/factory-1/toilet-reform/guide2/
+- https://reiclam.github.io/factory-1/toilet-reform/plans/
+- https://reiclam.github.io/factory-1/toilet-reform/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

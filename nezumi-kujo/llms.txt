@@ -1,0 +1,16 @@
+# AIネズミ駆除の相談室
+
+> AIネズミ駆除の相談室は、家にネズミが出たときに、捕獲だけで済むのか、侵入口の封鎖や清掃まで必要かを分け、総額の目安を計算する専門メディアです。ネズミ駆除は「捕まえる作業」と「入れなくする工事」の2層があり、後者を省くと再発しやすい分野です。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/nezumi-kujo/
+- https://reiclam.github.io/factory-1/nezumi-kujo/tool/
+- https://reiclam.github.io/factory-1/nezumi-kujo/guide1/
+- https://reiclam.github.io/factory-1/nezumi-kujo/guide2/
+- https://reiclam.github.io/factory-1/nezumi-kujo/plans/
+- https://reiclam.github.io/factory-1/nezumi-kujo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

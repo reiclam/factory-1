@@ -1,0 +1,16 @@
+# AI遺品整理の相談室
+
+> AI遺品整理の相談室は、実家の片付けとは別に、故人の住まいの遺品整理に絞って、家族で進められる範囲と業者に頼む範囲の境目、料金の目安を示す専門メディアです。遺品整理は気持ちの整理と物理的な作業が重なるため、急がず、でも賃貸の期限など現実の制約とも両立させる進め方を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/ihin-seiri/
+- https://reiclam.github.io/factory-1/ihin-seiri/tool/
+- https://reiclam.github.io/factory-1/ihin-seiri/guide1/
+- https://reiclam.github.io/factory-1/ihin-seiri/guide2/
+- https://reiclam.github.io/factory-1/ihin-seiri/plans/
+- https://reiclam.github.io/factory-1/ihin-seiri/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

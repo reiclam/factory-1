@@ -1,0 +1,16 @@
+# AI傷病手当金の計算室
+
+> AI傷病手当金の計算室は、病気やけがで会社を休む会社員のために、傷病手当金の1日あたりの金額の目安の計算方法と、支給される期間、申請書の進め方を整理する専門メディアです。健康保険の制度であり、国民健康保険には原則として無い制度である点も明示します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shoubyo-teate-calc/
+- https://reiclam.github.io/factory-1/shoubyo-teate-calc/tool/
+- https://reiclam.github.io/factory-1/shoubyo-teate-calc/guide1/
+- https://reiclam.github.io/factory-1/shoubyo-teate-calc/guide2/
+- https://reiclam.github.io/factory-1/shoubyo-teate-calc/plans/
+- https://reiclam.github.io/factory-1/shoubyo-teate-calc/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

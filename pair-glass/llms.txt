@@ -1,0 +1,16 @@
+# AIペアガラスの相談室
+
+> AIペアガラスの相談室は、窓の結露や冷気、ガラスの内部の曇りに悩む人のために、ガラスだけの交換で済む場合とサッシごとの工事になる場合の総額を分けて案内する専門メディアです。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/pair-glass/
+- https://reiclam.github.io/factory-1/pair-glass/tool/
+- https://reiclam.github.io/factory-1/pair-glass/guide1/
+- https://reiclam.github.io/factory-1/pair-glass/guide2/
+- https://reiclam.github.io/factory-1/pair-glass/plans/
+- https://reiclam.github.io/factory-1/pair-glass/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

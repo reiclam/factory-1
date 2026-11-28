@@ -1,0 +1,16 @@
+# AI希望ナンバーの相談室
+
+> AI希望ナンバーの相談室は、車のナンバープレートを希望番号や図柄ナンバーに変えるときの費用と手順を計算する専門メディアです。人気の番号は抽選になること、図柄には追加の費用がかかること、字光式は器具の取付まで必要になることなど、申し込む前に知っておきたい総額と条件を整理します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/kibou-number/
+- https://reiclam.github.io/factory-1/kibou-number/tool/
+- https://reiclam.github.io/factory-1/kibou-number/guide1/
+- https://reiclam.github.io/factory-1/kibou-number/guide2/
+- https://reiclam.github.io/factory-1/kibou-number/plans/
+- https://reiclam.github.io/factory-1/kibou-number/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

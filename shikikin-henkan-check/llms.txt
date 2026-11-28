@@ -1,0 +1,16 @@
+# AI敷金返還のチェック室
+
+> AI敷金返還のチェック室は、賃貸住宅を退去する人のために、敷金の精算書の項目の見方と、差し引かれる費用が妥当かを確かめるポイント、返還までの流れを整理する専門メディアです。原状回復の負担の考え方と合わせて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/shikikin-henkan-check/
+- https://reiclam.github.io/factory-1/shikikin-henkan-check/tool/
+- https://reiclam.github.io/factory-1/shikikin-henkan-check/guide1/
+- https://reiclam.github.io/factory-1/shikikin-henkan-check/guide2/
+- https://reiclam.github.io/factory-1/shikikin-henkan-check/plans/
+- https://reiclam.github.io/factory-1/shikikin-henkan-check/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

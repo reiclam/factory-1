@@ -1,0 +1,16 @@
+# AIカーコーティングの相談室
+
+> AIカーコーティングの相談室は、車のコーティングについて、種類ごとの総額と維持の手間を計算する専門メディアです。新車購入時に勧められることが多いコーティングですが、駐車環境や洗車の習慣によっては、効果を実感しにくい人もいます。種類の違いと「やらない」という選択肢まで含めて案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-coating/
+- https://reiclam.github.io/factory-1/car-coating/tool/
+- https://reiclam.github.io/factory-1/car-coating/guide1/
+- https://reiclam.github.io/factory-1/car-coating/guide2/
+- https://reiclam.github.io/factory-1/car-coating/plans/
+- https://reiclam.github.io/factory-1/car-coating/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

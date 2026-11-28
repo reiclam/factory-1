@@ -1,0 +1,16 @@
+# AI源泉徴収票の読み方室
+
+> AI源泉徴収票の読み方室は、会社員やパート・アルバイトの人のために、源泉徴収票の各欄が何を表し、数字同士がどうつながっているかを整理する専門メディアです。住宅ローンの申告や転職、副業の申告で必要になる場面に合わせて、見る順番を案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/gensen-yomikata/
+- https://reiclam.github.io/factory-1/gensen-yomikata/tool/
+- https://reiclam.github.io/factory-1/gensen-yomikata/guide1/
+- https://reiclam.github.io/factory-1/gensen-yomikata/guide2/
+- https://reiclam.github.io/factory-1/gensen-yomikata/plans/
+- https://reiclam.github.io/factory-1/gensen-yomikata/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

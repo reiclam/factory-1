@@ -1,0 +1,16 @@
+# AI排水管洗浄の相談室
+
+> AI排水管洗浄の相談室は、排水の流れの悪さや臭いに対して、排水ますの清掃で済むのか、高圧洗浄がどの範囲まで必要なのかを先に分け、総額の目安を計算する専門メディアです。訪問営業で「家全体の洗浄が必要」と言われても、症状が出ている系統だけの洗浄で十分なことがあります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/haisui-senjo/
+- https://reiclam.github.io/factory-1/haisui-senjo/tool/
+- https://reiclam.github.io/factory-1/haisui-senjo/guide1/
+- https://reiclam.github.io/factory-1/haisui-senjo/guide2/
+- https://reiclam.github.io/factory-1/haisui-senjo/plans/
+- https://reiclam.github.io/factory-1/haisui-senjo/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

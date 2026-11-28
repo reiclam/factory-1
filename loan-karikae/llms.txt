@@ -1,0 +1,16 @@
+# AI住宅ローン借り換え判定室
+
+> AI住宅ローン借り換え判定室は、住宅ローンの借り換えを勧められて迷っている人のために、利息の軽減額と諸費用を並べて損得の目安を案内する専門メディアです。控除の話ではなく借り換えの判断に絞り、得にならない条件では借り換えなくてよいと正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/loan-karikae/
+- https://reiclam.github.io/factory-1/loan-karikae/tool/
+- https://reiclam.github.io/factory-1/loan-karikae/guide1/
+- https://reiclam.github.io/factory-1/loan-karikae/guide2/
+- https://reiclam.github.io/factory-1/loan-karikae/plans/
+- https://reiclam.github.io/factory-1/loan-karikae/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

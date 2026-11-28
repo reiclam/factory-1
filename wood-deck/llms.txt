@@ -1,0 +1,16 @@
+# AIウッドデッキの相談室
+
+> AIウッドデッキの相談室は、庭で過ごす時間と洗濯物干しのためにウッドデッキを考えている人のために、設置総額を広さと素材から整理する専門メディアです。天然木と人工木では、初期費用とその後の手入れが大きく違います。使い方の想定が曖昧なまま広く作ると、使わない場所にお金をかけることになります。庭の使い方から正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/wood-deck/
+- https://reiclam.github.io/factory-1/wood-deck/tool/
+- https://reiclam.github.io/factory-1/wood-deck/guide1/
+- https://reiclam.github.io/factory-1/wood-deck/guide2/
+- https://reiclam.github.io/factory-1/wood-deck/plans/
+- https://reiclam.github.io/factory-1/wood-deck/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

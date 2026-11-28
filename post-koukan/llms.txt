@@ -1,0 +1,16 @@
+# AIポスト交換の相談室
+
+> AIポスト交換の相談室は、郵便ポストのふたの不具合や容量不足に悩む人のために、ポスト本体と設置方法ごとの総額を示す専門メディアです。チラシと郵便の量に合わない大きなポストは勧めません。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/post-koukan/
+- https://reiclam.github.io/factory-1/post-koukan/tool/
+- https://reiclam.github.io/factory-1/post-koukan/guide1/
+- https://reiclam.github.io/factory-1/post-koukan/guide2/
+- https://reiclam.github.io/factory-1/post-koukan/plans/
+- https://reiclam.github.io/factory-1/post-koukan/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

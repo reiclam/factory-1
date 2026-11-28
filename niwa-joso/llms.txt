@@ -1,0 +1,16 @@
+# AI除草サービスの相談室
+
+> AI除草サービスの相談室は、庭や空き地の草刈り・除草を頼むときの、広さと作業内容ごとの総額の目安を計算する専門メディアです。除草は「刈るだけ」の料金に見えて、処分や予防を足すと総額が変わります。空き家の管理や、実家の庭の手入れにも使える物差しを用意します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/niwa-joso/
+- https://reiclam.github.io/factory-1/niwa-joso/tool/
+- https://reiclam.github.io/factory-1/niwa-joso/guide1/
+- https://reiclam.github.io/factory-1/niwa-joso/guide2/
+- https://reiclam.github.io/factory-1/niwa-joso/plans/
+- https://reiclam.github.io/factory-1/niwa-joso/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

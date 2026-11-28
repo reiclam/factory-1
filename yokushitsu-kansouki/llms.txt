@@ -1,0 +1,16 @@
+# AI浴室乾燥の相談室
+
+> AI浴室乾燥の相談室は、雨の日の洗濯物の干し場所と冬の浴室の寒さに悩む人のために、浴室乾燥機の後付けと交換の総額を電気工事から整理する専門メディアです。浴室乾燥は便利な反面、電気代と乾燥時間の現実を知って選ぶ必要があります。部屋干しと除湿機で足りる家庭も多く、その場合は無理に勧めません。洗濯の習慣から正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/yokushitsu-kansouki/
+- https://reiclam.github.io/factory-1/yokushitsu-kansouki/tool/
+- https://reiclam.github.io/factory-1/yokushitsu-kansouki/guide1/
+- https://reiclam.github.io/factory-1/yokushitsu-kansouki/guide2/
+- https://reiclam.github.io/factory-1/yokushitsu-kansouki/plans/
+- https://reiclam.github.io/factory-1/yokushitsu-kansouki/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

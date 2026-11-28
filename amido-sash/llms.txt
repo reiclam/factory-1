@@ -1,0 +1,16 @@
+# AI網戸・サッシの相談室
+
+> AI網戸・サッシの相談室は、網戸の破れやサッシの重さ、すき間風に悩む人のために、張替えと調整と交換の総額を不調の場所から整理する専門メディアです。窓の不調の多くは、戸車の調整や網の張替えなど小さな直しで改善します。サッシごとの交換は大工事になるため、本当に必要な場合だけに絞る案内をします。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/amido-sash/
+- https://reiclam.github.io/factory-1/amido-sash/tool/
+- https://reiclam.github.io/factory-1/amido-sash/guide1/
+- https://reiclam.github.io/factory-1/amido-sash/guide2/
+- https://reiclam.github.io/factory-1/amido-sash/plans/
+- https://reiclam.github.io/factory-1/amido-sash/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

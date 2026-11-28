@@ -1,0 +1,16 @@
+# AI買い替え時期の相談室
+
+> AI買い替え時期の相談室は、「そろそろ買い替え時か」を感覚ではなく材料で判定する専門メディアです。車検のタイミング、年式と走行距離、家族構成の変化、維持費の推移を組み合わせて、今替える理由があるのか、まだ乗る方が得なのかを整理します。替える理由が薄い場合は、その結論も正直に出します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/car-kaikae-timing/
+- https://reiclam.github.io/factory-1/car-kaikae-timing/tool/
+- https://reiclam.github.io/factory-1/car-kaikae-timing/guide1/
+- https://reiclam.github.io/factory-1/car-kaikae-timing/guide2/
+- https://reiclam.github.io/factory-1/car-kaikae-timing/plans/
+- https://reiclam.github.io/factory-1/car-kaikae-timing/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

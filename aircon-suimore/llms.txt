@@ -1,0 +1,16 @@
+# AIエアコン修理の相談室
+
+> AIエアコン修理の相談室は、エアコンから水が漏れる・冷えない・動かないといった故障について、掃除ではなく「修理」の観点で、原因ごとの修理費の目安と、買い替えに切り替える境目を示す専門メディアです。水漏れの多くはドレンのつまりで直りますが、基板やガスの問題は修理費の段が変わります。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/aircon-suimore/
+- https://reiclam.github.io/factory-1/aircon-suimore/tool/
+- https://reiclam.github.io/factory-1/aircon-suimore/guide1/
+- https://reiclam.github.io/factory-1/aircon-suimore/guide2/
+- https://reiclam.github.io/factory-1/aircon-suimore/plans/
+- https://reiclam.github.io/factory-1/aircon-suimore/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

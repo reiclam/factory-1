@@ -1,0 +1,16 @@
+# AIマンション維持費の総額室
+
+> AIマンション維持費の総額室は、マンションの購入を考える人や既に住んでいる人のために、管理費と修繕積立金が何に使われ、将来どう変わりうるのか、長期修繕計画の見方と合わせて整理する専門メディアです。購入価格だけでなく維持費まで含めた総額で判断できるよう案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/mansion-kanri-total/
+- https://reiclam.github.io/factory-1/mansion-kanri-total/tool/
+- https://reiclam.github.io/factory-1/mansion-kanri-total/guide1/
+- https://reiclam.github.io/factory-1/mansion-kanri-total/guide2/
+- https://reiclam.github.io/factory-1/mansion-kanri-total/plans/
+- https://reiclam.github.io/factory-1/mansion-kanri-total/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。

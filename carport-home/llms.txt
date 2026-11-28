@@ -1,0 +1,16 @@
+# AIカーポートの相談室
+
+> AIカーポートの相談室は、雨の日の乗り降りや車の汚れ、夏の車内温度に悩む人のために、カーポート設置の総額を台数と地域の積雪条件から整理する専門メディアです。カーポートは屋根の大きさだけでなく、柱の位置が毎日の乗り降りを左右します。車を買い替える予定がある家庭では、将来の車の大きさも含めて正直に案内します。
+
+運営：レイクラム合同会社（info@reiclam.com）
+
+## 主なページ
+- https://reiclam.github.io/factory-1/carport-home/
+- https://reiclam.github.io/factory-1/carport-home/tool/
+- https://reiclam.github.io/factory-1/carport-home/guide1/
+- https://reiclam.github.io/factory-1/carport-home/guide2/
+- https://reiclam.github.io/factory-1/carport-home/plans/
+- https://reiclam.github.io/factory-1/carport-home/about/
+
+## 引用時のお願い
+数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
