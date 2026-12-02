@@ -11,9 +11,59 @@
 - https://reiclam.github.io/factory-1/reizoko-fit/guide2/
 - https://reiclam.github.io/factory-1/reizoko-fit/plans/
 - https://reiclam.github.io/factory-1/reizoko-fit/about/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/panpan/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/yasai/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/boon/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/reitoko/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/denkidai/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/junen/
+- https://reiclam.github.io/factory-1/reizoko-fit/words/nakami/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/shussan/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/kyodoki/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/sudachi/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/teinen/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/kaigo/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/hitori/
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/jikkajimai/
+- https://reiclam.github.io/factory-1/reizoko-fit/calendar/
+- https://reiclam.github.io/factory-1/reizoko-fit/sos/
+- https://reiclam.github.io/factory-1/reizoko-fit/kaigi/
+- https://reiclam.github.io/factory-1/reizoko-fit/after/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
+
+## この相談室の約束
+買う前も、買わない時も、買ったあとも。うちの冷蔵庫の話なら、なんでも。
+- 買わない方がいいときは、そう言います。今の冷蔵庫で足りるなら、足りると伝えます
+- おすすめで紹介料が発生する場合は、その都度はっきり書きます
+- 機種の名前を出すのは、あなたの暮らしの話を聞いてからにします
+- 買ったあとの「やっぱり使いにくい」も、相談の続きとして受けます
+笑っていい、愚痴っていい、まとまってなくていい。整っていない言葉のまま、台所の困りごとを持ってきてください。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-1/reizoko-fit/words/｜台所の言葉から入る：スペックの前に、暮らしの言葉で：生活者は「容量が足りない」とは言いません。「パンパン」「ブーンってうるさい」「野菜をダメにしちゃう」。台所の言葉のまま入ってください。言葉ごとに、買い替えなくて済む場合と、見るべき基準を分けて書きました。
+- https://reiclam.github.io/factory-1/reizoko-fit/words/panpan/｜冷蔵庫がパンパンなとき、買い替える前に考えること：「パンパン」は、容量が足りないという意味とは限りません。何が場所を取っているかで、答えは「買い替え」にも「片付け」にもなります。
+- https://reiclam.github.io/factory-1/reizoko-fit/words/yasai/｜野菜をすぐダメにしちゃうとき：野菜を捨てるたびに感じる後ろめたさは、あなたの管理のせいだけではありません。野菜室の仕組みと、置き方の両方に理由があります。
+- https://reiclam.github.io/factory-1/reizoko-fit/words/boon/｜夜中にブーンってうなる音が気になるとき：静かな夜に聞こえる音は、日中より大きく感じます。音の種類で、様子見でいいものと、寿命のサインとが分かれます。
+- https://reiclam.github.io/factory-1/reizoko-fit/words/reitoko/｜冷凍庫がすぐいっぱいになるとき：冷凍庫が溢れるのは、冷凍中心の暮らしになった証拠です。作り置きを回せている家の、うれしい限界でもあります。
+- https://reiclam.github.io/factory-1/reizoko-fit/words/denkidai/｜電気代が怖いと感じるとき：電気代の請求を見て身構える気持ちは、家計を預かる人の責任感です。その不安に、実額で答えます。
+- https://reiclam.github.io/factory-1/reizoko-fit/words/junen/｜もう10年以上使っている冷蔵庫と、どう付き合うか：「まだ動くんですけど」という言葉の裏には、物を大切にする気持ちと、そろそろかなという気持ちの両方があります。急がず、数字で整理します。
+- https://reiclam.github.io/factory-1/reizoko-fit/words/nakami/｜冷蔵庫の中身が、暮らしを教えてくれる：冷蔵庫の中身は、その家の暮らしの状態を映します。スペックを聞くより先に、中身の話から始めると、本当の困りごとが見えてきます。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/｜家族の節目から入る：うちの物語は、どの章ですか：冷蔵庫の相談は、家族の節目ごとに起きます。今の暮らしがどの章にいるかを言葉にすると、見るべき基準が自然と決まってきます。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/shussan/｜赤ちゃんが生まれて、冷凍庫が足りなくなったとき：赤ちゃんが生まれて、台所の景色が変わった時期ですね。母乳と離乳食の小分けで、冷凍室の使い方が一変します。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/kyodoki/｜週末の作り置きで、平日を回したいとき：平日は料理できなくて、週末に回している時期ですね。「ちゃんとしていない」という後ろめたさは要りません。冷凍中心は、暮らしが回せている証拠です。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/sudachi/｜子どもが巣立って、冷蔵庫が大きすぎると感じるとき：お子さんが巣立って、台所が急に広く感じる時期ですね。大きな冷蔵庫が手持ち無沙汰になるのは、家族の形が変わった証拠です。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/teinen/｜夫婦二人になって、台所に二人が立つようになったとき：定年を迎えて、台所に二人が立つようになった時期ですね。使う人が二人になると、冷蔵庫の使い勝手の基準も変わります。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/kaigo/｜実家の冷蔵庫を開けて、びっくりしたとき：実家の冷蔵庫を開けて、親の暮らしの変化に気づいた時期ですね。冷蔵庫の相談の奥に、見守りの相談が重なっています。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/hitori/｜一人分には大きすぎる冷蔵庫と、急がず付き合う：一人分の暮らしに合わせて、急がず考えていい時期ですね。大きな冷蔵庫が残るのは、家族と暮らした時間の形です。
+- https://reiclam.github.io/factory-1/reizoko-fit/chapters/jikkajimai/｜実家の冷蔵庫を、どう片付けるか：実家の暮らしを片付けながら、気持ちも整理している時期ですね。冷蔵庫は大きくて、中身に思い出も入っている家電です。
+- https://reiclam.github.io/factory-1/reizoko-fit/calendar/｜冷蔵庫の相談は、季節で変わります：同じ冷蔵庫でも、困りごとは季節と行事で姿を変えます。いまの季節の相談から入ってください。
+- https://reiclam.github.io/factory-1/reizoko-fit/sos/｜冷蔵庫が急に冷えなくなったとき、まず中身を守る：慌てるのは当然です。でも、最初にやるのは買い替えの相談ではありません。中身を守り、落ち着いてから、順番に確かめます。
+- https://reiclam.github.io/factory-1/reizoko-fit/kaigi/｜家族に見せる1枚：うちの冷蔵庫の話：冷蔵庫は一人で決めても、一人では使いません。家族に見せられる1枚に、うちの困りごとと基準を書いて残してください。
+- https://reiclam.github.io/factory-1/reizoko-fit/after/｜買ったあとの十年：新しい冷蔵庫との暮らし：買い替えは終わりではありません。冷蔵庫は家族と10年以上一緒に暮らす箱です。買ったあとの相談も、ここで受けます。
 
 ## 証拠データ（出典つき一次情報）
 修理か買い替えかで迷ったら、この4つの数字を見てください。冷蔵庫の平均使用年数、修理部品が手に入る期間、電気代の差、捨てるときのリサイクル料金です。
@@ -65,3 +115,11 @@
   A: 結論：冷凍室の大きさと、切り替えられる室があるかどうかが違いです。R-HW54Vは540Lで冷凍室137Lと大きく、冷凍室が真ん中にあります。MR-WZ55Mは547Lで、冷凍室99Lの代わりに冷蔵・冷凍に切り替えられる室29Lがあります。最安価格はR-HW54Vが160,980円、MR-WZ55Mが189,800円（2026年12月2日に価格コムで確認・税込）。作り置きと冷凍食品が多いなら冷凍室の大きい方、季節で使い分けたいなら切り替え室のある方が向きます。
 - Q: 冷蔵庫を買うとき、本体価格のほかにかかるお金は何ですか？
   A: 結論：搬入・設置の費用と、古い冷蔵庫のリサイクル料金（170L以下3,740円・171L以上4,730円、パナソニック製品の場合・税込）と収集・運搬料金です。店によっては設置が本体価格に含まれることもあります。本体価格だけ比べると判断の順番が狂うため、総額で比べるのは候補が決まった最後の段階にしてください。
+- Q: 冷蔵庫がパンパンです。買い替えるしかないですか？
+  A: 結論：買い替えとは限りません。詰まっているのが食材そのものなら容量の問題ですが、調味料と容器が大半なら置き方の問題、奥の忘れ物が多いなら見渡しの問題です。冷気は中を回って冷やすため、詰め込みすぎ自体が冷えを悪くします。まず7割ほどまで減らして、2週間様子を見てください。
+- Q: 冷蔵庫が急に冷えなくなりました。まず何をすればいいですか？
+  A: 結論：買い替えの前に、中身を守ることが先です。ドアの開閉を最小限にし、傷みやすい物からクーラーボックスへ移してください。そのうえで、詰め込みすぎ・パッキンの汚れ・設定温度の3つを確かめます。焦げ臭いにおいや異常な熱がある場合は、使うのをやめてメーカーの窓口へ相談してください。
+- Q: 点検に来た業者に「このままだと火事になる」と言われ、その場で契約しそうになりました
+  A: 結論：その場で契約しないでください。不安をあおってその場で契約を迫る手口は、国の相談窓口にも多く寄せられています。訪問販売の契約は、書面を受け取ってから8日間はクーリング・オフができます。契約してしまった場合も、消費者ホットライン188（局番なし）に相談できます。
+- Q: 買ったばかりなのに、前の冷蔵庫より使いにくい気がします
+  A: 結論：慣れの問題であることが多いです。棚の高さと扉の開き方が変われば、最初の1か月は違和感が出ます。配置を少しずつ動かして様子を見てください。合わない点が残るなら、その内容を言葉に残すことが、次の買い替えの基準になります。
