@@ -11,6 +11,31 @@
 - https://reiclam.github.io/factory-1/jibaiseki-more-check/guide2/
 - https://reiclam.github.io/factory-1/jibaiseki-more-check/plans/
 - https://reiclam.github.io/factory-1/jibaiseki-more-check/about/
+- https://reiclam.github.io/factory-1/jibaiseki-more-check/kijun/
+- https://reiclam.github.io/factory-1/jibaiseki-more-check/before-sign/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
+
+## この相談室の約束
+請求できる項目を、出し忘れたまま終わらせないために。
+- 示談交渉の代行と、過失割合の判断は扱いません。扱うのは、請求できる項目の確認と、公式基準との比べ方だけです
+- 金額は確定しません。目安は国土交通省が公表している自賠責の支払基準で示し、出典と確認日を必ず添えます
+- 示談書にサインする前に、項目の抜けを確かめる順番を先に置きます。サインの後では、原則として見直しができません
+- 弁護士費用特約が使えるかの確認は、項目がそろった後の最終段階で案内します
+事故の直後で、何から手をつければよいか分からない状態のまま来てください。項目の全体像から一緒に並べます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-1/jibaiseki-more-check/kijun/｜提示が来たら、公式基準と比べる：保険会社の提示額は、どの基準で計算されたかで意味が変わります。自賠責基準・任意保険基準・弁護士基準（裁判所の目安）の3つを分けて、提示の内訳を見る順番をまとめました。
+- https://reiclam.github.io/factory-1/jibaiseki-more-check/before-sign/｜示談書にサインする前の確認リスト：示談書にサインした後は、原則として内容を見直せません。サインの前に、請求項目・日数・収入・基準・過失の5点を、このシートで1つずつ確かめてください。
+
+## 証拠データ（出典つき一次情報）
+保険会社の提示と比べるときの土台になる、公式の基準です。傷害の限度額120万円は、治療費・休業損害・慰謝料などを合わせた上限です。
+- 傷害の支払限度額：被害者1人につき120万円（治療費・文書料・休業損害・慰謝料を合わせた上限。提示の合計と比べる土台になります）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
+- 慰謝料：1日4,300円（対象日数は、けがの状態と実治療日数などをみて治療期間内で決まります）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
+- 休業損害：原則1日6,100円（収入の減少を立証できれば、1日19,000円を上限に実額が支払われます。有給休暇の使用や家事従事者も対象です）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
+- 看護料：入院1日4,200円／自宅看護・通院1日2,100円（原則として12歳以下の子どもの付き添い、または医師が看護の必要性を認めた場合が対象です）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
+- 入院中の諸雑費：原則1日1,100円（入院中に要した雑費の目安です）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
+
+## 機械可読データ（CSV）
+- https://reiclam.github.io/factory-1/jibaiseki-more-check/kijun.csv｜自賠責の支払基準（国土交通省出典・確認日2026-12-03）
