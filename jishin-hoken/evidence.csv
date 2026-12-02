@@ -1,0 +1,11 @@
+item,value,basis,source,checked
+支払いの割合（全損）,保険金額の100％（時価額が限度）,損害の区分ごとに割合が決まります。修理費の実額で計算する方式とは別です,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
+支払いの割合（大半損）,保険金額の60％（時価額の60％が限度）,建物は主要構造部の損害額が時価の40％以上50％未満のとき,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
+支払いの割合（小半損）,保険金額の30％（時価額の30％が限度）,建物は主要構造部の損害額が時価の20％以上40％未満のとき,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
+支払いの割合（一部損）,保険金額の5％（時価額の5％が限度）,建物は主要構造部の損害額が時価の3％以上20％未満のとき。これに届かない損害では支払われません,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
+保険金額の設定範囲,"火災保険金額の30％〜50％（建物5,000万円・家財1,000万円が限度）",上限まで付けても建て替え費の全額にはならないことが多い理由です,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
+"基本料率・東京都（保険金額1,000万円・1年）","イ構造27,500円／ロ構造41,100円",イ構造は鉄骨・コンクリート造等、ロ構造は木造等。同じ都道府県では木造が高い,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/standard_premiums.html,2026-12-03
+"基本料率・大阪府（保険金額1,000万円・1年）","イ構造11,600円／ロ構造19,500円","都道府県で最大約3.8倍の差があります（イ構造：最低7,300円〜最高27,500円）",https://www.mof.go.jp/policy/financial_system/earthquake_insurance/standard_premiums.html,2026-12-03
+割引（重ねて使えません）,免震50％／耐震等級3 50％・等級2 30％・等級1 10％／耐震診断10％／建築年10％,使える割引は1つだけです。証券と証明書類で確認できます,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
+地震保険料控除,所得税は最高5万円・住民税は最高2万5千円を所得から控除,税金の計算で、所得から差し引く制度です,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
+1回の地震での総支払限度額,12兆円（政府と民間の合計）,この額を超える被害では、保険金が割合で減ることがあります,https://www.mof.go.jp/policy/financial_system/earthquake_insurance/jisin.htm,2026-12-03
