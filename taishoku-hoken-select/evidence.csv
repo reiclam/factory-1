@@ -1,0 +1,12 @@
+item,value,basis,source,checked
+任意継続の申出の期限,資格喪失日（退職日の翌日）から20日以内,退職日までに継続して2か月以上の被保険者期間があることが条件です。郵送は必着です（協会けんぽ）,https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/,2026-12-03
+任意継続の加入期間,最長2年,2年を過ぎると資格を失います。就職や希望による喪失の申出でも終わります（協会けんぽ）,https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/,2026-12-03
+任意継続の保険料の決まり方,退職時の標準報酬月額（上限32万円・令和7年度）×都道府県の料率、全額自己負担,在職中は会社と折半でしたが、任意継続は全額を自分で払います。被扶養者の有無で保険料は変わりません（協会けんぽ）,https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/,2026-12-03
+任意継続の納付期限,毎月10日（過ぎると資格を失う）,期限までに納めないと、翌日に資格を失います。初回の納付が遅れた場合は被保険者でなかったものとなります（協会けんぽ）,https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/,2026-12-03
+計算例：標準報酬月額20万円・東京（40歳未満）,"月19,820円","200,000円×9.91％（協会けんぽ令和7年度・東京都の健康保険料率）",https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html,2026-12-03
+計算例：標準報酬月額28万円・東京（40歳未満）,"月27,748円","280,000円×9.91％（同上）",https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html,2026-12-03
+計算例：上限32万円・東京（40歳未満）,"月31,712円","320,000円×9.91％（同上）。退職時の標準報酬月額が32万円を超えていた人は、この額で計算します",https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html,2026-12-03
+計算例：上限32万円・東京（40〜64歳）,"月36,800円","320,000円×（9.91％＋介護保険料率1.59％）（同上）",https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html,2026-12-03
+料率の地域差（上限32万円の月額例）,"大阪32,768円／沖縄30,208円",大阪府10.24％・沖縄県9.44％（協会けんぽ令和7年度）。任意継続の料率は住所地の都道府県で決まります,https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html,2026-12-03
+国保の届出の期限,退職日の翌日から14日以内に市区町村へ,加入の届出が遅れても保険料は資格を得た時点までさかのぼります（厚生労働省の国保案内）,https://www.mhlw.go.jp/stf/newpage_21517.html,2026-12-03
+会社都合で辞めた人の国保の軽減,前年の給与所得を30/100として算定,雇用保険の特定受給資格者と特定理由離職者が対象。期間は失業時から翌年度末まで。届出が要ります（厚生労働省）,https://www.mhlw.go.jp/stf/newpage_21517.html,2026-12-03

@@ -11,6 +11,35 @@
 - https://reiclam.github.io/factory-1/taishoku-hoken-select/guide2/
 - https://reiclam.github.io/factory-1/taishoku-hoken-select/plans/
 - https://reiclam.github.io/factory-1/taishoku-hoken-select/about/
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/keigen/
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/fuyo/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
+
+## この相談室の約束
+退職後の健康保険は、比べる前に期限があります。任意継続は資格を失った日から20日以内、国保は14日以内です。協会けんぽの公式数字で任意継続の月額を先に出し、国保側の軽減を確かめる順番まで示します。
+- 金額の根拠は公式数字だけを使います。任意継続の月額は、退職時の標準報酬月額（上限32万円・令和7年度）に、住んでいる都道府県の協会けんぽ料率を掛けて計算します
+- 出典を示せない月額の目安は置きません。このサイトに以前あった、出典のない国保と任意継続の月額と社労士相談料の目安は外しました。窓口への相談は無料です
+- 比べる順番を先に示します。家族の扶養に入れるかを確かめ、会社都合の退職なら国保の軽減（給与所得30/100）を入れた額で、任意継続と比べます
+- 申し込みの案内は置きません。期限内に比べ終えて、自分で選べる状態になることが、このサイトの仕事です
+退職日が決まった状態のまま来てください。期限から逆算して、比べる順番を一緒に決めます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/keigen/｜会社都合で辞めた人は、国保の軽減を入れた額で任意継続と比べる：倒産や解雇、雇い止めなどで辞めた人は、国民健康保険料の計算で前年の給与所得を30/100として算定する軽減があります（厚生労働省）。軽減を入れない額で比べると、結論が逆になる場合があります。
+- https://reiclam.github.io/factory-1/taishoku-hoken-select/fuyo/｜家族の扶養に入れれば、本人の保険料はかからない：家族が加入している健康保険の被扶養者になれる場合、本人の保険料の負担は原則ありません（協会けんぽ）。条件は家族の勤務先と保険者が判定するため、このページでは確かめる点を先に示します。
+
+## 証拠データ（出典つき一次情報）
+任意継続の物差しと月額例は、協会けんぽの公式案内と令和7年度の料率だけを使います。国保の料率は市区町村ごとに違うため、金額の相場は置かず、仕組みと軽減だけを示します。
+機械可読版（CSV）：https://reiclam.github.io/factory-1/taishoku-hoken-select/evidence.csv
+- 任意継続の申出の期限：資格喪失日（退職日の翌日）から20日以内（退職日までに継続して2か月以上の被保険者期間があることが条件です。郵送は必着です（協会けんぽ））出典：https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/（確認日：2026-12-03）
+- 任意継続の加入期間：最長2年（2年を過ぎると資格を失います。就職や希望による喪失の申出でも終わります（協会けんぽ））出典：https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/（確認日：2026-12-03）
+- 任意継続の保険料の決まり方：退職時の標準報酬月額（上限32万円・令和7年度）×都道府県の料率、全額自己負担（在職中は会社と折半でしたが、任意継続は全額を自分で払います。被扶養者の有無で保険料は変わりません（協会けんぽ））出典：https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/（確認日：2026-12-03）
+- 任意継続の納付期限：毎月10日（過ぎると資格を失う）（期限までに納めないと、翌日に資格を失います。初回の納付が遅れた場合は被保険者でなかったものとなります（協会けんぽ））出典：https://www.kyoukaikenpo.or.jp/shibu/miyagi/public_relations/018/（確認日：2026-12-03）
+- 計算例：標準報酬月額20万円・東京（40歳未満）：月19,820円（200,000円×9.91％（協会けんぽ令和7年度・東京都の健康保険料率））出典：https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html（確認日：2026-12-03）
+- 計算例：標準報酬月額28万円・東京（40歳未満）：月27,748円（280,000円×9.91％（同上））出典：https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html（確認日：2026-12-03）
+- 計算例：上限32万円・東京（40歳未満）：月31,712円（320,000円×9.91％（同上）。退職時の標準報酬月額が32万円を超えていた人は、この額で計算します）出典：https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html（確認日：2026-12-03）
+- 計算例：上限32万円・東京（40〜64歳）：月36,800円（320,000円×（9.91％＋介護保険料率1.59％）（同上））出典：https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html（確認日：2026-12-03）
+- 料率の地域差（上限32万円の月額例）：大阪32,768円／沖縄30,208円（大阪府10.24％・沖縄県9.44％（協会けんぽ令和7年度）。任意継続の料率は住所地の都道府県で決まります）出典：https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r07/index.html（確認日：2026-12-03）
+- 国保の届出の期限：退職日の翌日から14日以内に市区町村へ（加入の届出が遅れても保険料は資格を得た時点までさかのぼります（厚生労働省の国保案内））出典：https://www.mhlw.go.jp/stf/newpage_21517.html（確認日：2026-12-03）
+- 会社都合で辞めた人の国保の軽減：前年の給与所得を30/100として算定（雇用保険の特定受給資格者と特定理由離職者が対象。期間は失業時から翌年度末まで。届出が要ります（厚生労働省））出典：https://www.mhlw.go.jp/stf/newpage_21517.html（確認日：2026-12-03）
