@@ -1,6 +1,6 @@
 # AIキッチンリフォーム計算室
 
-> AIキッチンリフォーム計算室は、キッチンの交換にかかる総額を、本体価格と工事費、付帯費用に分けて計算する専門メディアです。見積もりで後から増えやすい項目を先に並べ、ショールームに行く前に、自分の家の条件での目安を持てるようにします。価格や条件は相場の目安として示し、出典を示せない数値にはその旨を明記します。確認できないことは確認できないと書きます。
+> AIキッチンリフォーム計算室は、キッチンを替える前に、替える範囲の決め方と、メーカー公式の基本価格の物差しと、見積書と契約の読み方を確かめる専門メディアです。全体交換だけが答えの置き方をしません。不便の原因が設備だけなら部分交換で足りる場合があり、出典を示せない金額は置きません。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
@@ -11,6 +11,32 @@
 - https://reiclam.github.io/factory-1/reform-kitchen/guide2/
 - https://reiclam.github.io/factory-1/reform-kitchen/plans/
 - https://reiclam.github.io/factory-1/reform-kitchen/about/
+- https://reiclam.github.io/factory-1/reform-kitchen/mitsumori/
+- https://reiclam.github.io/factory-1/reform-kitchen/bubun/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
+
+## この相談室の約束
+キッチン本体の金額は、メーカー公式の基本価格を物差しに確かめます。LIXILリシェルSI（間口300cm・I型・奥行65cm・食器洗い乾燥機なし）の基本価格は、扉グループ1で782,000円、グループ3で1,007,000円、グループ6で1,704,000円です（いずれも税抜・カタログ掲載価格）。工事費は家の状態で変わるため、見積書の項目ごとの単価と数量で確かめます。
+- 金額の根拠は公式だけを使います。本体価格はLIXILのWEBカタログ、見積書の相談は国土交通大臣指定の住まいるダイヤル、契約のルールは公的窓口の案内です
+- 出典を示せない金額の目安は置きません。このサイトに以前あった、出典のない本体・工事・処分の金額と総額は外しました
+- 確かめる順番を先に示します。替える範囲、次に公式の基本価格、次に見積書の内訳、最後に契約と解約のルールです
+- 申し込みの案内は置きません。替える範囲と替えない範囲が自分で決められる状態になることが、このサイトの仕事です
+見積書を横に置いてください。本体・工事・処分が項目ごとに分かれ、単価と数量が書かれているかから確かめます。
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.github.io/factory-1/reform-kitchen/mitsumori/｜キッチンリフォームの見積書は、項目ごとの単価と数量を先に確かめる：一式表記が多い見積書は、項目ごとの単価と数量への書き換えを頼めます。契約前の見積書は、住まいるダイヤルの無料見積チェックで第三者の助言も受けられます。
+- https://reiclam.github.io/factory-1/reform-kitchen/bubun/｜キッチンの不便は、原因ごとに分けると替える範囲が決まる：収納不足や掃除のしにくさ、設備の古さは、原因ごとに直し方が違います。設備だけが原因の場所は部分交換で足りる場合があり、全体交換は最後の選択肢として比べます。
+
+## 証拠データ（出典つき一次情報）
+本体価格はLIXILのWEBカタログ掲載の基本価格、見積書と契約の相談先は公的窓口の案内だけを使います。工事費は事業者と家の状態で決まるため、この表の数字だけで総額は出しません。
+機械可読版（CSV）：https://reiclam.github.io/factory-1/reform-kitchen/evidence.csv
+- リシェルSI基本価格（扉グループ1）：782,000円（税抜）（間口300cm・壁付I型・奥行65cm・食器洗い乾燥機なしの基本価格です（LIXIL公式カタログ））出典：https://webcatalog.lixil.co.jp/iportal/CatalogPageGroupDetail.do?method=initial_screen&volumeID=LXL13001&catalogID=9612570000&pageGroupID=3&designID=oldinter（確認日：2026-12-05）
+- リシェルSI基本価格（扉グループ3）：1,007,000円（税抜）（同じ間口300cm・I型・奥行65cm・食器洗い乾燥機なしで、扉グループ3の基本価格です（LIXIL公式カタログ））出典：https://webcatalog.lixil.co.jp/iportal/CatalogPageGroupDetail.do?method=initial_screen&volumeID=LXL13001&catalogID=9612570000&pageGroupID=3&designID=oldinter（確認日：2026-12-05）
+- リシェルSI基本価格（扉グループ6）：1,704,000円（税抜）（同じ条件で扉グループ6の基本価格です。扉の仕様だけでグループ1との差は922,000円です（LIXIL公式カタログ））出典：https://webcatalog.lixil.co.jp/iportal/CatalogPageGroupDetail.do?method=initial_screen&volumeID=LXL13001&catalogID=9612570000&pageGroupID=3&designID=oldinter（確認日：2026-12-05）
+- 食器洗い乾燥機を付ける場合の加算：155,000円（税抜）（グループ1で食器洗い乾燥機付937,000円と、なし782,000円の差です（LIXIL公式カタログ））出典：https://webcatalog.lixil.co.jp/iportal/CatalogPageGroupDetail.do?method=initial_screen&volumeID=LXL13001&catalogID=9612570000&pageGroupID=3&designID=oldinter（確認日：2026-12-05）
+- 住まいるダイヤル：0570-016-100（国土交通大臣指定の住宅専門の相談窓口です。契約前の見積書を無料でチェックするサービスがあり、受付は10時から17時（土・日・祝休日、年末年始を除く）です（国土交通省））出典：https://www.mlit.go.jp/jutakukentiku/jutaku-kentiku.files/kashitanpocorner/consumer/reform.html（確認日：2026-12-05）
+- 相見積りの取り方：2社以上（住宅リフォーム推進協議会のガイドブックは、2社以上の業者からプランと見積りを取ると費用の目安や対応の違いが分かると案内しています）出典：https://www.j-reform.com/publish/pdf_guidebook/31-07-P04-15.pdf（確認日：2026-12-05）
+- クーリング・オフ（訪問販売）：8日以内（訪問販売に当たるリフォーム契約は、法定書面を受け取った日から8日以内はクーリング・オフができます。期間内なら工事が始まった後や完了した後でも使え、元の状態に戻すよう求められます（広島市公式））出典：https://www.city.hiroshima.lg.jp/living/shouhi/1021181/1003260.html（確認日：2026-12-05）
+- 過量販売の目安：1年に累積3回以上（消費者庁は2022年6月22日、訪問販売等で1年間に累積3回以上の使っていない部位（床下・屋根・小屋裏・基礎・外壁等）のリフォーム工事は、特定商取引法違反になるおそれがあるとの考え方を示しました（大阪府公式））出典：https://www.pref.osaka.lg.jp/faq/o070120/faq_002135.html（確認日：2026-12-05）
