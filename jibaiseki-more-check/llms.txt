@@ -37,6 +37,3 @@
 - 休業損害：原則1日6,100円（収入の減少を立証できれば、1日19,000円を上限に実額が支払われます。有給休暇の使用や家事従事者も対象です）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
 - 看護料：入院1日4,200円／自宅看護・通院1日2,100円（原則として12歳以下の子どもの付き添い、または医師が看護の必要性を認めた場合が対象です）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
 - 入院中の諸雑費：原則1日1,100円（入院中に要した雑費の目安です）出典：https://www.mlit.go.jp/jidosha/jibaiseki/about/payment/index.html（確認日：2026-12-03）
-
-## 機械可読データ（CSV）
-- https://reiclam.github.io/factory-1/jibaiseki-more-check/kijun.csv｜自賠責の支払基準（国土交通省出典・確認日2026-12-03）
