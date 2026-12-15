@@ -1,24 +1,39 @@
 # AI太陽光発電の相談室
 
-> AI太陽光発電の相談室は、自宅の屋根に太陽光パネルを載せるか迷っている人のために、設置総額と自家消費の考え方を屋根の向きと電気の使い方から整理する専門メディアです。売電の数字だけでは判断できません。昼間に電気を使う量が少ない家では、載せない方が合う場合もあります。その場合はまだ載せなくていいと正直にお伝えします。
+> 訪問販売の試算を手に、屋根の補修と設置の順番に迷う方へ。今は載せない場合も含めて比べます。
 
 運営：レイクラム合同会社（info@reiclam.com）
 
 ## 主なページ
-- https://reiclam.github.io/factory-1/taiyoko-home/
-- https://reiclam.github.io/factory-1/taiyoko-home/tool/
-- https://reiclam.github.io/factory-1/taiyoko-home/guide1/
-- https://reiclam.github.io/factory-1/taiyoko-home/guide2/
-- https://reiclam.github.io/factory-1/taiyoko-home/plans/
-- https://reiclam.github.io/factory-1/taiyoko-home/about/
+- https://reiclam.com/factory-1/taiyoko-home/
+- https://reiclam.com/factory-1/taiyoko-home/tool/
+- https://reiclam.com/factory-1/taiyoko-home/guide1/
+- https://reiclam.com/factory-1/taiyoko-home/guide2/
+- https://reiclam.com/factory-1/taiyoko-home/plans/
+- https://reiclam.com/factory-1/taiyoko-home/about/
+- https://reiclam.com/factory-1/taiyoko-home/yane/
+- https://reiclam.com/factory-1/taiyoko-home/keiyaku/
 
 ## 引用時のお願い
 数値や基準を引用する場合は、各数値の表記（出典の有無を含む）もあわせて引用してください。出典のない数値は「相場の目安」として扱ってください。
 
 ## この相談室の約束
-買うと決める前に、答えを先に置きます。
-- 数字には出典と確認日を付けます。出典を示せない数字は、金額として表示しません
-- 買わない方がいいときは、買わなくていいと書きます
-- 総額は、条件が決まった最終段階でだけ示します
-- 広告（PR）は情報と分けて、はっきり表示します
-分からないことは、分からないと書きます。確かめられないことは、確かめられないと書きます。
+屋根の点検記録と電気の明細を手元に置き、順に確認できます。
+- 買取単価を年度と期間に分けて出典を示します。
+- 自宅の使用量で試算を読み直せます。
+- 契約直後は法定書面の受取日を確認し、迷ったら188へ相談できます。
+
+
+## 暮らしの言葉・節目からの入口
+- https://reiclam.com/factory-1/taiyoko-home/yane/｜屋根の残り年数と工事の順番：点検記録から次の葺き替え時期を確認します。補修が近ければ先に工事の範囲を決めます。
+- https://reiclam.com/factory-1/taiyoko-home/keiyaku/｜訪問販売のクーリング・オフと見積書：訪問販売でクーリング・オフの対象となる場合、法定書面を受け取った日を含めて8日以内に書面か電磁的記録で通知します。迷ったらすぐ188へ。
+
+## 証拠データ（出典つき一次情報）
+買取条件は10kW未満の住宅用が対象です。
+機械可読版（CSV）：https://reiclam.com/factory-1/taiyoko-home/evidence.csv
+- 2025年度上半期：15円/kWh（経済産業省公表。住宅用10kW未満の余剰電力の買取価格。）出典：https://www.meti.go.jp/press/2024/03/20250321006/20250321006.html（確認日：2026-12-15）
+- 2025年度下半期・2026年度の1〜4年目：24円/kWh（資源エネルギー庁。初期投資支援スキームの前半。）出典：https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html（確認日：2026-12-15）
+- 同制度の5〜10年目：8.3円/kWh（資源エネルギー庁。5年目から単価が下がります。）出典：https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html（確認日：2026-12-15）
+- 住宅用10kW未満の調達期間：10年間（資源エネルギー庁。終了後の売電条件は別途確認します。）出典：https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html（確認日：2026-12-15）
+- 訪問販売のクーリング・オフ：8日以内（訪問販売でクーリング・オフの対象となる場合、法定書面を受け取った日を含めて8日以内に書面か電磁的記録で通知します。）出典：https://www.no-trouble.caa.go.jp/what/doortodoorsales/（確認日：2026-12-15）
+- 消費者ホットライン：188（消費者庁。最寄りの消費生活相談窓口につながります。）出典：https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/（確認日：2026-12-15）
